@@ -27,7 +27,7 @@ import org.eclipse.emf.common.util.EList;
  * </ul>
  *
  * @see graph.GraphPackage#getNode()
- * @model annotation="http://www.eclipse.org/emf/2002/Ecore constraints='ComparatorSemanticConstraint'"
+ * @model annotation="http://www.eclipse.org/emf/2002/Ecore constraints='SplitterSemanticConstraint'"
  * @generated
  */
 public interface Node extends Identifiable {
@@ -181,18 +181,18 @@ public interface Node extends Identifiable {
 	/**
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @model annotation="http://www.eclipse.org/emf/2002/Ecore/OCL/Pivot body='\n\t\t-- Strong trust factor: Attacker can observe up to M \n\t\tif self.Attacker = true and self.trustFactor = \'STRONG\' then\n\t\t     self.outedges-&gt;forAll( e |\n\t\t       e.edgelabel-&gt;forAll(l | l.level &lt;= 2)\n\t\t     )\n\t\t   and\n\t\t     self.inedges -&gt;forAll( e |\n\t\t       e.edgelabel-&gt;forAll(l | l.level &lt;= 2)\n\t\t     )\n\t\t else\n\t\t     true\n\t\t endif\n\t\t\t'"
+	 * @model annotation="http://www.eclipse.org/emf/2002/Ecore/OCL/Pivot body='\n\t\t-- Strong trust factor: Attacker can observe up to H \n\t\tif self.Attacker = true and self.trustFactor = \'HIGH\' then\n\t\t     self.outedges-&gt;forAll( e |\n\t\t       e.edgelabel-&gt;forAll(l | l.level &lt;= 3)\n\t\t     )\n\t\t   and\n\t\t     self.inedges -&gt;forAll( e |\n\t\t       e.edgelabel-&gt;forAll(l | l.level &lt;= 3)\n\t\t     )\n\t\t else\n\t\t     true\n\t\t endif\n\t\t\t'"
 	 * @generated
 	 */
-	boolean PrivacyPolicyViolationStrong(DiagnosticChain diagnostics, Map<Object, Object> context);
+	boolean PrivacyPolicyViolationHigh(DiagnosticChain diagnostics, Map<Object, Object> context);
 
 	/**
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @model annotation="http://www.eclipse.org/emf/2002/Ecore/OCL/Pivot body='\n\t\t-- Weak trust factor: Attacker can observe only N\n\t\tif self.Attacker = true and self.trustFactor = \'WEAK\' then\n\t\t     self.outedges-&gt;forAll( e |\n\t\t       e.edgelabel-&gt;forAll(l | l.level &lt; 1)\n\t\t     )\n\t\t   and\n\t\t     self.inedges -&gt;forAll( e |\n\t\t       e.edgelabel-&gt;forAll(l | l.level &lt; 1)\n\t\t     )\n\t\t else\n\t\t     true\n\t\t endif\n\t\t\t'"
+	 * @model annotation="http://www.eclipse.org/emf/2002/Ecore/OCL/Pivot body='\n\t\t-- Weak trust factor: Attacker can observe up to L \n\t\tif self.Attacker = true and self.trustFactor = \'LOW\' then\n\t\t     self.outedges-&gt;forAll( e |\n\t\t       e.edgelabel-&gt;forAll(l | l.level &lt;= 1)\n\t\t     )\n\t\t   and\n\t\t     self.inedges -&gt;forAll( e |\n\t\t       e.edgelabel-&gt;forAll(l | l.level &lt;= 1)\n\t\t     )\n\t\t else\n\t\t     true\n\t\t endif\n\t\t\t'"
 	 * @generated
 	 */
-	boolean PrivacyPolicyViolationWeak(DiagnosticChain diagnostics, Map<Object, Object> context);
+	boolean PrivacyPolicyViolationLow(DiagnosticChain diagnostics, Map<Object, Object> context);
 
 	/**
 	 * <!-- begin-user-doc -->
@@ -241,6 +241,14 @@ public interface Node extends Identifiable {
 	 * @generated
 	 */
 	boolean DimensionalityReductionSemanticConstraint(DiagnosticChain diagnostics, Map<Object, Object> context);
+
+	/**
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @model annotation="http://www.eclipse.org/emf/2002/Ecore/OCL/Pivot body='\n\t\t-- Strongest trust factor: Attacker can observe up to C \n\t\tif self.Attacker = true and self.trustFactor = \'CRITICAL\' then\n\t\t     self.outedges-&gt;forAll( e |\n\t\t       e.edgelabel-&gt;forAll(l | l.level &lt;= 4)\n\t\t     )\n\t\t   and\n\t\t     self.inedges -&gt;forAll( e |\n\t\t       e.edgelabel-&gt;forAll(l | l.level &lt;= 4)\n\t\t     )\n\t\t else\n\t\t     true\n\t\t endif\n\t\t\t'"
+	 * @generated
+	 */
+	boolean PrivacyPolicyViolationCritical(DiagnosticChain diagnostics, Map<Object, Object> context);
 
 	/**
 	 * <!-- begin-user-doc -->
@@ -325,6 +333,14 @@ public interface Node extends Identifiable {
 	/**
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
+	 * @model annotation="http://www.eclipse.org/emf/2002/Ecore/OCL/Pivot body='\n\t\t-- Weakest trust factor: Attacker can observe only N\n\t\tif self.Attacker = true and self.trustFactor = \'NONE\' then\n\t\t     self.outedges-&gt;forAll( e |\n\t\t       e.edgelabel-&gt;forAll(l | l.level &lt; 1)\n\t\t     )\n\t\t   and\n\t\t     self.inedges -&gt;forAll( e |\n\t\t       e.edgelabel-&gt;forAll(l | l.level &lt; 1)\n\t\t     )\n\t\t else\n\t\t     true\n\t\t endif\n\t\t\t'"
+	 * @generated
+	 */
+	boolean PrivacyPolicyViolationNone(DiagnosticChain diagnostics, Map<Object, Object> context);
+
+	/**
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
 	 * @model annotation="http://www.eclipse.org/emf/2002/Ecore/OCL/Pivot body='\n\t\t\tself.responsibility-&gt;select(r | r.ID.matches(\'^.*Splitter.*$\'))\n\t\t\t\t-&gt;forAll(r | \n\t\t\t\t\t-- negated join operation\n\t\t\t\t\tr.outgoingassets-&gt;size() &gt;= 2 and r.incomingassets-&gt;size() &gt;= 1 and r.incomingassets-&gt;size() &lt; r.outgoingassets-&gt;size()\t\n\t\t\t\t)\n\t\t'"
 	 * @generated
 	 */
@@ -365,7 +381,7 @@ public interface Node extends Identifiable {
 	/**
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @model annotation="http://www.eclipse.org/emf/2002/Ecore/OCL/Pivot body='\n\t\t-- Medium trust factor: attacker can observe up to L \n\t\tif self.Attacker = true and self.trustFactor = \'MEDIUM\' then\n\t\t     self.outedges-&gt;forAll( e |\n\t\t       e.edgelabel-&gt;forAll(l | l.level &lt;= 1)\n\t\t     )\n\t\t   and\n\t\t     self.inedges -&gt;forAll( e |\n\t\t       e.edgelabel-&gt;forAll(l | l.level &lt;= 1)\n\t\t     )\n\t\t else\n\t\t     true\n\t\t endif\n\t\t\t'"
+	 * @model annotation="http://www.eclipse.org/emf/2002/Ecore/OCL/Pivot body='\n\t\t-- Medium trust factor: Attacker can observe up to M \n\t\tif self.Attacker = true and self.trustFactor = \'MEDIUM\' then\n\t\t     self.outedges-&gt;forAll( e |\n\t\t       e.edgelabel-&gt;forAll(l | l.level &lt;= 2)\n\t\t     )\n\t\t   and\n\t\t     self.inedges -&gt;forAll( e |\n\t\t       e.edgelabel-&gt;forAll(l | l.level &lt;= 2)\n\t\t     )\n\t\t else\n\t\t     true\n\t\t endif\n\t\t\t'"
 	 * @generated
 	 */
 	boolean PrivacyPolicyViolationMedium(DiagnosticChain diagnostics, Map<Object, Object> context);

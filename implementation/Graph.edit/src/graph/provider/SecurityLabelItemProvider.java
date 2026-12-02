@@ -118,8 +118,7 @@ public class SecurityLabelItemProvider
 	 */
 	@Override
 	public String getText(Object object) {
-		String labelValue = ((SecurityLabel)object).getObjective();
-		String label = labelValue == null ? null : labelValue.toString();
+		String label = ((SecurityLabel)object).getObjective();
 		return label == null || label.length() == 0 ?
 			getString("_UI_SecurityLabel_type") :
 			getString("_UI_SecurityLabel_type") + " " + label;

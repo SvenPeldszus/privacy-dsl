@@ -387,22 +387,22 @@ public interface GraphPackage extends EPackage {
 	int NODE_FEATURE_COUNT = IDENTIFIABLE_FEATURE_COUNT + 8;
 
 	/**
-	 * The operation id for the '<em>Privacy Policy Violation Strong</em>' operation.
+	 * The operation id for the '<em>Privacy Policy Violation High</em>' operation.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @generated
 	 * @ordered
 	 */
-	int NODE___PRIVACY_POLICY_VIOLATION_STRONG__DIAGNOSTICCHAIN_MAP = IDENTIFIABLE_OPERATION_COUNT + 0;
+	int NODE___PRIVACY_POLICY_VIOLATION_HIGH__DIAGNOSTICCHAIN_MAP = IDENTIFIABLE_OPERATION_COUNT + 0;
 
 	/**
-	 * The operation id for the '<em>Privacy Policy Violation Weak</em>' operation.
+	 * The operation id for the '<em>Privacy Policy Violation Low</em>' operation.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @generated
 	 * @ordered
 	 */
-	int NODE___PRIVACY_POLICY_VIOLATION_WEAK__DIAGNOSTICCHAIN_MAP = IDENTIFIABLE_OPERATION_COUNT + 1;
+	int NODE___PRIVACY_POLICY_VIOLATION_LOW__DIAGNOSTICCHAIN_MAP = IDENTIFIABLE_OPERATION_COUNT + 1;
 
 	/**
 	 * The operation id for the '<em>Classification Semantic Constraint</em>' operation.
@@ -423,121 +423,22 @@ public interface GraphPackage extends EPackage {
 	int NODE___JOINER_SEMANTIC_CONSTRAINT__DIAGNOSTICCHAIN_MAP = IDENTIFIABLE_OPERATION_COUNT + 3;
 
 	/**
-	 * The operation id for the '<em>Discarder Semantic Constraint</em>' operation.
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @generated
-	 * @ordered
-	 */
-	int NODE___DISCARDER_SEMANTIC_CONSTRAINT__DIAGNOSTICCHAIN_MAP = IDENTIFIABLE_OPERATION_COUNT + 4;
-
-	/**
-	 * The operation id for the '<em>Authenticator Semantic Constraint</em>' operation.
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @generated
-	 * @ordered
-	 */
-	int NODE___AUTHENTICATOR_SEMANTIC_CONSTRAINT__DIAGNOSTICCHAIN_MAP = IDENTIFIABLE_OPERATION_COUNT + 5;
-
-	/**
-	 * The operation id for the '<em>Forward Semantic Constraint</em>' operation.
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @generated
-	 * @ordered
-	 */
-	int NODE___FORWARD_SEMANTIC_CONSTRAINT__DIAGNOSTICCHAIN_MAP = IDENTIFIABLE_OPERATION_COUNT + 6;
-
-	/**
-	 * The operation id for the '<em>User Semantic Constraint</em>' operation.
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @generated
-	 * @ordered
-	 */
-	int NODE___USER_SEMANTIC_CONSTRAINT__DIAGNOSTICCHAIN_MAP = IDENTIFIABLE_OPERATION_COUNT + 7;
-
-	/**
-	 * The operation id for the '<em>Privacy Policy Violation Medium</em>' operation.
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @generated
-	 * @ordered
-	 */
-	int NODE___PRIVACY_POLICY_VIOLATION_MEDIUM__DIAGNOSTICCHAIN_MAP = IDENTIFIABLE_OPERATION_COUNT + 8;
-
-	/**
-	 * The operation id for the '<em>Encrypt Semantic Constraint</em>' operation.
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @generated
-	 * @ordered
-	 */
-	int NODE___ENCRYPT_SEMANTIC_CONSTRAINT__DIAGNOSTICCHAIN_MAP = IDENTIFIABLE_OPERATION_COUNT + 9;
-
-	/**
-	 * The operation id for the '<em>Verifier Semantic Constraint</em>' operation.
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @generated
-	 * @ordered
-	 */
-	int NODE___VERIFIER_SEMANTIC_CONSTRAINT__DIAGNOSTICCHAIN_MAP = IDENTIFIABLE_OPERATION_COUNT + 10;
-
-	/**
 	 * The operation id for the '<em>Attacker Observation Violation</em>' operation.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @generated
 	 * @ordered
 	 */
-	int NODE___ATTACKER_OBSERVATION_VIOLATION__DIAGNOSTICCHAIN_MAP = IDENTIFIABLE_OPERATION_COUNT + 11;
+	int NODE___ATTACKER_OBSERVATION_VIOLATION__DIAGNOSTICCHAIN_MAP = IDENTIFIABLE_OPERATION_COUNT + 4;
 
 	/**
-	 * The operation id for the '<em>Clustering Semantic Constraint</em>' operation.
+	 * The operation id for the '<em>Discarder Semantic Constraint</em>' operation.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @generated
 	 * @ordered
 	 */
-	int NODE___CLUSTERING_SEMANTIC_CONSTRAINT__DIAGNOSTICCHAIN_MAP = IDENTIFIABLE_OPERATION_COUNT + 12;
-
-	/**
-	 * The operation id for the '<em>Copier Semantic Constraint</em>' operation.
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @generated
-	 * @ordered
-	 */
-	int NODE___COPIER_SEMANTIC_CONSTRAINT__DIAGNOSTICCHAIN_MAP = IDENTIFIABLE_OPERATION_COUNT + 13;
-
-	/**
-	 * The operation id for the '<em>Dimensionality Reduction Semantic Constraint</em>' operation.
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @generated
-	 * @ordered
-	 */
-	int NODE___DIMENSIONALITY_REDUCTION_SEMANTIC_CONSTRAINT__DIAGNOSTICCHAIN_MAP = IDENTIFIABLE_OPERATION_COUNT + 14;
-
-	/**
-	 * The operation id for the '<em>Recommendation Semantic Constraint</em>' operation.
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @generated
-	 * @ordered
-	 */
-	int NODE___RECOMMENDATION_SEMANTIC_CONSTRAINT__DIAGNOSTICCHAIN_MAP = IDENTIFIABLE_OPERATION_COUNT + 15;
-
-	/**
-	 * The operation id for the '<em>Splitter Semantic Constraint</em>' operation.
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @generated
-	 * @ordered
-	 */
-	int NODE___SPLITTER_SEMANTIC_CONSTRAINT__DIAGNOSTICCHAIN_MAP = IDENTIFIABLE_OPERATION_COUNT + 16;
+	int NODE___DISCARDER_SEMANTIC_CONSTRAINT__DIAGNOSTICCHAIN_MAP = IDENTIFIABLE_OPERATION_COUNT + 5;
 
 	/**
 	 * The operation id for the '<em>Business Semantic Constraint</em>' operation.
@@ -546,52 +447,7 @@ public interface GraphPackage extends EPackage {
 	 * @generated
 	 * @ordered
 	 */
-	int NODE___BUSINESS_SEMANTIC_CONSTRAINT__DIAGNOSTICCHAIN_MAP = IDENTIFIABLE_OPERATION_COUNT + 17;
-
-	/**
-	 * The operation id for the '<em>Decrypt Semantic Constraint</em>' operation.
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @generated
-	 * @ordered
-	 */
-	int NODE___DECRYPT_SEMANTIC_CONSTRAINT__DIAGNOSTICCHAIN_MAP = IDENTIFIABLE_OPERATION_COUNT + 18;
-
-	/**
-	 * The operation id for the '<em>Decision Making Semantic Constraint</em>' operation.
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @generated
-	 * @ordered
-	 */
-	int NODE___DECISION_MAKING_SEMANTIC_CONSTRAINT__DIAGNOSTICCHAIN_MAP = IDENTIFIABLE_OPERATION_COUNT + 19;
-
-	/**
-	 * The operation id for the '<em>Prediction Semantic Constraint</em>' operation.
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @generated
-	 * @ordered
-	 */
-	int NODE___PREDICTION_SEMANTIC_CONSTRAINT__DIAGNOSTICCHAIN_MAP = IDENTIFIABLE_OPERATION_COUNT + 20;
-
-	/**
-	 * The operation id for the '<em>Data Generation Semantic Constraint</em>' operation.
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @generated
-	 * @ordered
-	 */
-	int NODE___DATA_GENERATION_SEMANTIC_CONSTRAINT__DIAGNOSTICCHAIN_MAP = IDENTIFIABLE_OPERATION_COUNT + 21;
-
-	/**
-	 * The operation id for the '<em>Store Semantic Constraint</em>' operation.
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @generated
-	 * @ordered
-	 */
-	int NODE___STORE_SEMANTIC_CONSTRAINT__DIAGNOSTICCHAIN_MAP = IDENTIFIABLE_OPERATION_COUNT + 22;
+	int NODE___BUSINESS_SEMANTIC_CONSTRAINT__DIAGNOSTICCHAIN_MAP = IDENTIFIABLE_OPERATION_COUNT + 6;
 
 	/**
 	 * The operation id for the '<em>Comparator Semantic Constraint</em>' operation.
@@ -600,7 +456,169 @@ public interface GraphPackage extends EPackage {
 	 * @generated
 	 * @ordered
 	 */
-	int NODE___COMPARATOR_SEMANTIC_CONSTRAINT__DIAGNOSTICCHAIN_MAP = IDENTIFIABLE_OPERATION_COUNT + 23;
+	int NODE___COMPARATOR_SEMANTIC_CONSTRAINT__DIAGNOSTICCHAIN_MAP = IDENTIFIABLE_OPERATION_COUNT + 7;
+
+	/**
+	 * The operation id for the '<em>Dimensionality Reduction Semantic Constraint</em>' operation.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 * @ordered
+	 */
+	int NODE___DIMENSIONALITY_REDUCTION_SEMANTIC_CONSTRAINT__DIAGNOSTICCHAIN_MAP = IDENTIFIABLE_OPERATION_COUNT + 8;
+
+	/**
+	 * The operation id for the '<em>Privacy Policy Violation Critical</em>' operation.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 * @ordered
+	 */
+	int NODE___PRIVACY_POLICY_VIOLATION_CRITICAL__DIAGNOSTICCHAIN_MAP = IDENTIFIABLE_OPERATION_COUNT + 9;
+
+	/**
+	 * The operation id for the '<em>Prediction Semantic Constraint</em>' operation.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 * @ordered
+	 */
+	int NODE___PREDICTION_SEMANTIC_CONSTRAINT__DIAGNOSTICCHAIN_MAP = IDENTIFIABLE_OPERATION_COUNT + 10;
+
+	/**
+	 * The operation id for the '<em>Copier Semantic Constraint</em>' operation.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 * @ordered
+	 */
+	int NODE___COPIER_SEMANTIC_CONSTRAINT__DIAGNOSTICCHAIN_MAP = IDENTIFIABLE_OPERATION_COUNT + 11;
+
+	/**
+	 * The operation id for the '<em>Decrypt Semantic Constraint</em>' operation.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 * @ordered
+	 */
+	int NODE___DECRYPT_SEMANTIC_CONSTRAINT__DIAGNOSTICCHAIN_MAP = IDENTIFIABLE_OPERATION_COUNT + 12;
+
+	/**
+	 * The operation id for the '<em>Decision Making Semantic Constraint</em>' operation.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 * @ordered
+	 */
+	int NODE___DECISION_MAKING_SEMANTIC_CONSTRAINT__DIAGNOSTICCHAIN_MAP = IDENTIFIABLE_OPERATION_COUNT + 13;
+
+	/**
+	 * The operation id for the '<em>Privacy Policy Violation None</em>' operation.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 * @ordered
+	 */
+	int NODE___PRIVACY_POLICY_VIOLATION_NONE__DIAGNOSTICCHAIN_MAP = IDENTIFIABLE_OPERATION_COUNT + 14;
+
+	/**
+	 * The operation id for the '<em>Privacy Policy Violation Medium</em>' operation.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 * @ordered
+	 */
+	int NODE___PRIVACY_POLICY_VIOLATION_MEDIUM__DIAGNOSTICCHAIN_MAP = IDENTIFIABLE_OPERATION_COUNT + 15;
+
+	/**
+	 * The operation id for the '<em>Recommendation Semantic Constraint</em>' operation.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 * @ordered
+	 */
+	int NODE___RECOMMENDATION_SEMANTIC_CONSTRAINT__DIAGNOSTICCHAIN_MAP = IDENTIFIABLE_OPERATION_COUNT + 16;
+
+	/**
+	 * The operation id for the '<em>User Semantic Constraint</em>' operation.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 * @ordered
+	 */
+	int NODE___USER_SEMANTIC_CONSTRAINT__DIAGNOSTICCHAIN_MAP = IDENTIFIABLE_OPERATION_COUNT + 17;
+
+	/**
+	 * The operation id for the '<em>Data Generation Semantic Constraint</em>' operation.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 * @ordered
+	 */
+	int NODE___DATA_GENERATION_SEMANTIC_CONSTRAINT__DIAGNOSTICCHAIN_MAP = IDENTIFIABLE_OPERATION_COUNT + 18;
+
+	/**
+	 * The operation id for the '<em>Store Semantic Constraint</em>' operation.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 * @ordered
+	 */
+	int NODE___STORE_SEMANTIC_CONSTRAINT__DIAGNOSTICCHAIN_MAP = IDENTIFIABLE_OPERATION_COUNT + 19;
+
+	/**
+	 * The operation id for the '<em>Clustering Semantic Constraint</em>' operation.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 * @ordered
+	 */
+	int NODE___CLUSTERING_SEMANTIC_CONSTRAINT__DIAGNOSTICCHAIN_MAP = IDENTIFIABLE_OPERATION_COUNT + 20;
+
+	/**
+	 * The operation id for the '<em>Verifier Semantic Constraint</em>' operation.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 * @ordered
+	 */
+	int NODE___VERIFIER_SEMANTIC_CONSTRAINT__DIAGNOSTICCHAIN_MAP = IDENTIFIABLE_OPERATION_COUNT + 21;
+
+	/**
+	 * The operation id for the '<em>Encrypt Semantic Constraint</em>' operation.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 * @ordered
+	 */
+	int NODE___ENCRYPT_SEMANTIC_CONSTRAINT__DIAGNOSTICCHAIN_MAP = IDENTIFIABLE_OPERATION_COUNT + 22;
+
+	/**
+	 * The operation id for the '<em>Authenticator Semantic Constraint</em>' operation.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 * @ordered
+	 */
+	int NODE___AUTHENTICATOR_SEMANTIC_CONSTRAINT__DIAGNOSTICCHAIN_MAP = IDENTIFIABLE_OPERATION_COUNT + 23;
+
+	/**
+	 * The operation id for the '<em>Forward Semantic Constraint</em>' operation.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 * @ordered
+	 */
+	int NODE___FORWARD_SEMANTIC_CONSTRAINT__DIAGNOSTICCHAIN_MAP = IDENTIFIABLE_OPERATION_COUNT + 24;
+
+	/**
+	 * The operation id for the '<em>Splitter Semantic Constraint</em>' operation.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 * @ordered
+	 */
+	int NODE___SPLITTER_SEMANTIC_CONSTRAINT__DIAGNOSTICCHAIN_MAP = IDENTIFIABLE_OPERATION_COUNT + 25;
 
 	/**
 	 * The number of operations of the '<em>Node</em>' class.
@@ -609,7 +627,7 @@ public interface GraphPackage extends EPackage {
 	 * @generated
 	 * @ordered
 	 */
-	int NODE_OPERATION_COUNT = IDENTIFIABLE_OPERATION_COUNT + 24;
+	int NODE_OPERATION_COUNT = IDENTIFIABLE_OPERATION_COUNT + 26;
 
 	/**
 	 * The meta object id for the '{@link graph.impl.SubgraphsImpl <em>Subgraphs</em>}' class.
@@ -1193,24 +1211,24 @@ public interface GraphPackage extends EPackage {
 	EAttribute getNode_TrustFactor();
 
 	/**
-	 * Returns the meta object for the '{@link graph.Node#PrivacyPolicyViolationStrong(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Privacy Policy Violation Strong</em>}' operation.
+	 * Returns the meta object for the '{@link graph.Node#PrivacyPolicyViolationHigh(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Privacy Policy Violation High</em>}' operation.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @return the meta object for the '<em>Privacy Policy Violation Strong</em>' operation.
-	 * @see graph.Node#PrivacyPolicyViolationStrong(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map)
+	 * @return the meta object for the '<em>Privacy Policy Violation High</em>' operation.
+	 * @see graph.Node#PrivacyPolicyViolationHigh(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map)
 	 * @generated
 	 */
-	EOperation getNode__PrivacyPolicyViolationStrong__DiagnosticChain_Map();
+	EOperation getNode__PrivacyPolicyViolationHigh__DiagnosticChain_Map();
 
 	/**
-	 * Returns the meta object for the '{@link graph.Node#PrivacyPolicyViolationWeak(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Privacy Policy Violation Weak</em>}' operation.
+	 * Returns the meta object for the '{@link graph.Node#PrivacyPolicyViolationLow(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Privacy Policy Violation Low</em>}' operation.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @return the meta object for the '<em>Privacy Policy Violation Weak</em>' operation.
-	 * @see graph.Node#PrivacyPolicyViolationWeak(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map)
+	 * @return the meta object for the '<em>Privacy Policy Violation Low</em>' operation.
+	 * @see graph.Node#PrivacyPolicyViolationLow(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map)
 	 * @generated
 	 */
-	EOperation getNode__PrivacyPolicyViolationWeak__DiagnosticChain_Map();
+	EOperation getNode__PrivacyPolicyViolationLow__DiagnosticChain_Map();
 
 	/**
 	 * Returns the meta object for the '{@link graph.Node#PredictionSemanticConstraint(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Prediction Semantic Constraint</em>}' operation.
@@ -1271,6 +1289,16 @@ public interface GraphPackage extends EPackage {
 	 * @generated
 	 */
 	EOperation getNode__DimensionalityReductionSemanticConstraint__DiagnosticChain_Map();
+
+	/**
+	 * Returns the meta object for the '{@link graph.Node#PrivacyPolicyViolationCritical(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Privacy Policy Violation Critical</em>}' operation.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @return the meta object for the '<em>Privacy Policy Violation Critical</em>' operation.
+	 * @see graph.Node#PrivacyPolicyViolationCritical(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map)
+	 * @generated
+	 */
+	EOperation getNode__PrivacyPolicyViolationCritical__DiagnosticChain_Map();
 
 	/**
 	 * Returns the meta object for the '{@link graph.Node#BusinessSemanticConstraint(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Business Semantic Constraint</em>}' operation.
@@ -1371,6 +1399,16 @@ public interface GraphPackage extends EPackage {
 	 * @generated
 	 */
 	EOperation getNode__DecisionMakingSemanticConstraint__DiagnosticChain_Map();
+
+	/**
+	 * Returns the meta object for the '{@link graph.Node#PrivacyPolicyViolationNone(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Privacy Policy Violation None</em>}' operation.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @return the meta object for the '<em>Privacy Policy Violation None</em>' operation.
+	 * @see graph.Node#PrivacyPolicyViolationNone(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map)
+	 * @generated
+	 */
+	EOperation getNode__PrivacyPolicyViolationNone__DiagnosticChain_Map();
 
 	/**
 	 * Returns the meta object for the '{@link graph.Node#SplitterSemanticConstraint(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Splitter Semantic Constraint</em>}' operation.
@@ -1816,20 +1854,20 @@ public interface GraphPackage extends EPackage {
 		EAttribute NODE__TRUST_FACTOR = eINSTANCE.getNode_TrustFactor();
 
 		/**
-		 * The meta object literal for the '<em><b>Privacy Policy Violation Strong</b></em>' operation.
+		 * The meta object literal for the '<em><b>Privacy Policy Violation High</b></em>' operation.
 		 * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
 		 * @generated
 		 */
-		EOperation NODE___PRIVACY_POLICY_VIOLATION_STRONG__DIAGNOSTICCHAIN_MAP = eINSTANCE.getNode__PrivacyPolicyViolationStrong__DiagnosticChain_Map();
+		EOperation NODE___PRIVACY_POLICY_VIOLATION_HIGH__DIAGNOSTICCHAIN_MAP = eINSTANCE.getNode__PrivacyPolicyViolationHigh__DiagnosticChain_Map();
 
 		/**
-		 * The meta object literal for the '<em><b>Privacy Policy Violation Weak</b></em>' operation.
+		 * The meta object literal for the '<em><b>Privacy Policy Violation Low</b></em>' operation.
 		 * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
 		 * @generated
 		 */
-		EOperation NODE___PRIVACY_POLICY_VIOLATION_WEAK__DIAGNOSTICCHAIN_MAP = eINSTANCE.getNode__PrivacyPolicyViolationWeak__DiagnosticChain_Map();
+		EOperation NODE___PRIVACY_POLICY_VIOLATION_LOW__DIAGNOSTICCHAIN_MAP = eINSTANCE.getNode__PrivacyPolicyViolationLow__DiagnosticChain_Map();
 
 		/**
 		 * The meta object literal for the '<em><b>Prediction Semantic Constraint</b></em>' operation.
@@ -1878,6 +1916,14 @@ public interface GraphPackage extends EPackage {
 		 * @generated
 		 */
 		EOperation NODE___DIMENSIONALITY_REDUCTION_SEMANTIC_CONSTRAINT__DIAGNOSTICCHAIN_MAP = eINSTANCE.getNode__DimensionalityReductionSemanticConstraint__DiagnosticChain_Map();
+
+		/**
+		 * The meta object literal for the '<em><b>Privacy Policy Violation Critical</b></em>' operation.
+		 * <!-- begin-user-doc -->
+		 * <!-- end-user-doc -->
+		 * @generated
+		 */
+		EOperation NODE___PRIVACY_POLICY_VIOLATION_CRITICAL__DIAGNOSTICCHAIN_MAP = eINSTANCE.getNode__PrivacyPolicyViolationCritical__DiagnosticChain_Map();
 
 		/**
 		 * The meta object literal for the '<em><b>Business Semantic Constraint</b></em>' operation.
@@ -1958,6 +2004,14 @@ public interface GraphPackage extends EPackage {
 		 * @generated
 		 */
 		EOperation NODE___DECISION_MAKING_SEMANTIC_CONSTRAINT__DIAGNOSTICCHAIN_MAP = eINSTANCE.getNode__DecisionMakingSemanticConstraint__DiagnosticChain_Map();
+
+		/**
+		 * The meta object literal for the '<em><b>Privacy Policy Violation None</b></em>' operation.
+		 * <!-- begin-user-doc -->
+		 * <!-- end-user-doc -->
+		 * @generated
+		 */
+		EOperation NODE___PRIVACY_POLICY_VIOLATION_NONE__DIAGNOSTICCHAIN_MAP = eINSTANCE.getNode__PrivacyPolicyViolationNone__DiagnosticChain_Map();
 
 		/**
 		 * The meta object literal for the '<em><b>Splitter Semantic Constraint</b></em>' operation.

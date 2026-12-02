@@ -62,7 +62,7 @@ public class NodeResponsibilityItemProvider
 
 			addIDPropertyDescriptor(object);
 			addNumberPropertyDescriptor(object);
-			addTaskPropertyDescriptor(object);
+			addContractTypesPropertyDescriptor(object);
 			addOutgoingassetsPropertyDescriptor(object);
 			addIncomingassetsPropertyDescriptor(object);
 		}
@@ -114,18 +114,18 @@ public class NodeResponsibilityItemProvider
 	}
 
 	/**
-	 * This adds a property descriptor for the Task feature.
+	 * This adds a property descriptor for the Contract Types feature.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @generated
 	 */
-	protected void addTaskPropertyDescriptor(Object object) {
+	protected void addContractTypesPropertyDescriptor(Object object) {
 		itemPropertyDescriptors.add
 			(createItemPropertyDescriptor
 				(((ComposeableAdapterFactory)adapterFactory).getRootAdapterFactory(),
 				 getResourceLocator(),
-				 getString("_UI_NodeResponsibility_task_feature"),
-				 getString("_UI_PropertyDescriptor_description", "_UI_NodeResponsibility_task_feature", "_UI_NodeResponsibility_type"),
+				 getString("_UI_NodeResponsibility_contractTypes_feature"),
+				 getString("_UI_PropertyDescriptor_description", "_UI_NodeResponsibility_contractTypes_feature", "_UI_NodeResponsibility_type"),
 				 GraphPackage.Literals.NODE_RESPONSIBILITY__CONTRACT_TYPES,
 				 true,
 				 false,

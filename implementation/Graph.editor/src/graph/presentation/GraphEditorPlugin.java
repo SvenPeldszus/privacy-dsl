@@ -8,8 +8,6 @@ import org.eclipse.emf.common.ui.EclipseUIPlugin;
 
 import org.eclipse.emf.common.util.ResourceLocator;
 
-import org.secdfd.model.provider.ModelEditPlugin;
-
 /**
  * This is the central singleton for the Graph editor plugin.
  * <!-- begin-user-doc -->
@@ -42,7 +40,6 @@ public final class GraphEditorPlugin extends EMFPlugin {
 	public GraphEditorPlugin() {
 		super
 			(new ResourceLocator [] {
-				ModelEditPlugin.INSTANCE,
 			});
 	}
 

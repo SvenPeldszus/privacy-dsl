@@ -77,11 +77,15 @@ public class GraphTables extends AbstractTables
 	public static final /*@NonInvalid*/ IntegerValue INT_0 = ValueUtil.integerValueOf("0");
 	public static final /*@NonInvalid*/ IntegerValue INT_1 = ValueUtil.integerValueOf("1");
 	public static final /*@NonInvalid*/ IntegerValue INT_2 = ValueUtil.integerValueOf("2");
+	public static final /*@NonInvalid*/ IntegerValue INT_3 = ValueUtil.integerValueOf("3");
+	public static final /*@NonInvalid*/ IntegerValue INT_4 = ValueUtil.integerValueOf("4");
 	public static final /*@NonInvalid*/ CollectionTypeId ORD_PRIMid_String = TypeId.ORDERED_SET.getSpecializedId(TypeId.STRING, true, ValueUtil.ZERO_VALUE, ValueUtil.UNLIMITED_VALUE);
 	public static final /*@NonInvalid*/ String STR_ = "";
+	public static final /*@NonInvalid*/ String STR_CRITICAL = "CRITICAL";
+	public static final /*@NonInvalid*/ String STR_HIGH = "HIGH";
+	public static final /*@NonInvalid*/ String STR_LOW = "LOW";
 	public static final /*@NonInvalid*/ String STR_MEDIUM = "MEDIUM";
-	public static final /*@NonInvalid*/ String STR_STRONG = "STRONG";
-	public static final /*@NonInvalid*/ String STR_WEAK = "WEAK";
+	public static final /*@NonInvalid*/ String STR_NONE = "NONE";
 	public static final /*@NonInvalid*/ String STR__94__a_Authenticator_a_$ = "^.*Authenticator.*$";
 	public static final /*@NonInvalid*/ String STR__94__a_Business_a_$ = "^.*Business.*$";
 	public static final /*@NonInvalid*/ String STR__94__a_Classification_a_$ = "^.*Classification.*$";

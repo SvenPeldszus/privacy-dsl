@@ -16,20 +16,32 @@ import junit.textui.TestRunner;
  * <p>
  * The following operations are tested:
  * <ul>
- *   <li>{@link graph.Node#CopierSemanticConstraint(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Copier Semantic Constraint</em>}</li>
- *   <li>{@link graph.Node#VerifierSemanticConstraint(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Verifier Semantic Constraint</em>}</li>
- *   <li>{@link graph.Node#BusinessSemanticConstraint(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Business Semantic Constraint</em>}</li>
- *   <li>{@link graph.Node#EncryptSemanticConstraint(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Encrypt Semantic Constraint</em>}</li>
+ *   <li>{@link graph.Node#PrivacyPolicyViolationHigh(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Privacy Policy Violation High</em>}</li>
+ *   <li>{@link graph.Node#PrivacyPolicyViolationLow(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Privacy Policy Violation Low</em>}</li>
+ *   <li>{@link graph.Node#ClassificationSemanticConstraint(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Classification Semantic Constraint</em>}</li>
  *   <li>{@link graph.Node#JoinerSemanticConstraint(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Joiner Semantic Constraint</em>}</li>
- *   <li>{@link graph.Node#DecryptSemanticConstraint(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Decrypt Semantic Constraint</em>}</li>
- *   <li>{@link graph.Node#StoreSemanticConstraint(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Store Semantic Constraint</em>}</li>
- *   <li>{@link graph.Node#ComparatorSemanticConstraint(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Comparator Semantic Constraint</em>}</li>
- *   <li>{@link graph.Node#DiscarderSemanticConstraint(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Discarder Semantic Constraint</em>}</li>
  *   <li>{@link graph.Node#AttackerObservationViolation(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Attacker Observation Violation</em>}</li>
- *   <li>{@link graph.Node#SplitterSemanticConstraint(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Splitter Semantic Constraint</em>}</li>
- *   <li>{@link graph.Node#ForwardSemanticConstraint(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Forward Semantic Constraint</em>}</li>
- *   <li>{@link graph.Node#AuthenticatorSemanticConstraint(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Authenticator Semantic Constraint</em>}</li>
+ *   <li>{@link graph.Node#DiscarderSemanticConstraint(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Discarder Semantic Constraint</em>}</li>
+ *   <li>{@link graph.Node#BusinessSemanticConstraint(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Business Semantic Constraint</em>}</li>
+ *   <li>{@link graph.Node#ComparatorSemanticConstraint(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Comparator Semantic Constraint</em>}</li>
+ *   <li>{@link graph.Node#DimensionalityReductionSemanticConstraint(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Dimensionality Reduction Semantic Constraint</em>}</li>
+ *   <li>{@link graph.Node#PrivacyPolicyViolationCritical(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Privacy Policy Violation Critical</em>}</li>
+ *   <li>{@link graph.Node#PredictionSemanticConstraint(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Prediction Semantic Constraint</em>}</li>
+ *   <li>{@link graph.Node#CopierSemanticConstraint(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Copier Semantic Constraint</em>}</li>
+ *   <li>{@link graph.Node#DecryptSemanticConstraint(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Decrypt Semantic Constraint</em>}</li>
+ *   <li>{@link graph.Node#DecisionMakingSemanticConstraint(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Decision Making Semantic Constraint</em>}</li>
+ *   <li>{@link graph.Node#PrivacyPolicyViolationNone(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Privacy Policy Violation None</em>}</li>
+ *   <li>{@link graph.Node#PrivacyPolicyViolationMedium(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Privacy Policy Violation Medium</em>}</li>
+ *   <li>{@link graph.Node#RecommendationSemanticConstraint(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Recommendation Semantic Constraint</em>}</li>
  *   <li>{@link graph.Node#UserSemanticConstraint(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>User Semantic Constraint</em>}</li>
+ *   <li>{@link graph.Node#DataGenerationSemanticConstraint(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Data Generation Semantic Constraint</em>}</li>
+ *   <li>{@link graph.Node#StoreSemanticConstraint(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Store Semantic Constraint</em>}</li>
+ *   <li>{@link graph.Node#ClusteringSemanticConstraint(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Clustering Semantic Constraint</em>}</li>
+ *   <li>{@link graph.Node#VerifierSemanticConstraint(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Verifier Semantic Constraint</em>}</li>
+ *   <li>{@link graph.Node#EncryptSemanticConstraint(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Encrypt Semantic Constraint</em>}</li>
+ *   <li>{@link graph.Node#AuthenticatorSemanticConstraint(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Authenticator Semantic Constraint</em>}</li>
+ *   <li>{@link graph.Node#ForwardSemanticConstraint(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Forward Semantic Constraint</em>}</li>
+ *   <li>{@link graph.Node#SplitterSemanticConstraint(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Splitter Semantic Constraint</em>}</li>
  * </ul>
  * </p>
  * @generated
@@ -103,6 +115,45 @@ public class NodeTest extends TestCase {
 	@Override
 	protected void tearDown() throws Exception {
 		setFixture(null);
+	}
+
+	/**
+	 * Tests the '{@link graph.Node#PrivacyPolicyViolationHigh(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Privacy Policy Violation High</em>}' operation.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @see graph.Node#PrivacyPolicyViolationHigh(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map)
+	 * @generated
+	 */
+	public void testPrivacyPolicyViolationHigh__DiagnosticChain_Map() {
+		// TODO: implement this operation test method
+		// Ensure that you remove @generated or mark it @generated NOT
+		fail();
+	}
+
+	/**
+	 * Tests the '{@link graph.Node#PrivacyPolicyViolationLow(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Privacy Policy Violation Low</em>}' operation.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @see graph.Node#PrivacyPolicyViolationLow(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map)
+	 * @generated
+	 */
+	public void testPrivacyPolicyViolationLow__DiagnosticChain_Map() {
+		// TODO: implement this operation test method
+		// Ensure that you remove @generated or mark it @generated NOT
+		fail();
+	}
+
+	/**
+	 * Tests the '{@link graph.Node#ClassificationSemanticConstraint(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Classification Semantic Constraint</em>}' operation.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @see graph.Node#ClassificationSemanticConstraint(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map)
+	 * @generated
+	 */
+	public void testClassificationSemanticConstraint__DiagnosticChain_Map() {
+		// TODO: implement this operation test method
+		// Ensure that you remove @generated or mark it @generated NOT
+		fail();
 	}
 
 	/**
@@ -184,6 +235,58 @@ public class NodeTest extends TestCase {
 	}
 
 	/**
+	 * Tests the '{@link graph.Node#DecisionMakingSemanticConstraint(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Decision Making Semantic Constraint</em>}' operation.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @see graph.Node#DecisionMakingSemanticConstraint(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map)
+	 * @generated
+	 */
+	public void testDecisionMakingSemanticConstraint__DiagnosticChain_Map() {
+		// TODO: implement this operation test method
+		// Ensure that you remove @generated or mark it @generated NOT
+		fail();
+	}
+
+	/**
+	 * Tests the '{@link graph.Node#PrivacyPolicyViolationNone(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Privacy Policy Violation None</em>}' operation.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @see graph.Node#PrivacyPolicyViolationNone(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map)
+	 * @generated
+	 */
+	public void testPrivacyPolicyViolationNone__DiagnosticChain_Map() {
+		// TODO: implement this operation test method
+		// Ensure that you remove @generated or mark it @generated NOT
+		fail();
+	}
+
+	/**
+	 * Tests the '{@link graph.Node#PrivacyPolicyViolationMedium(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Privacy Policy Violation Medium</em>}' operation.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @see graph.Node#PrivacyPolicyViolationMedium(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map)
+	 * @generated
+	 */
+	public void testPrivacyPolicyViolationMedium__DiagnosticChain_Map() {
+		// TODO: implement this operation test method
+		// Ensure that you remove @generated or mark it @generated NOT
+		fail();
+	}
+
+	/**
+	 * Tests the '{@link graph.Node#RecommendationSemanticConstraint(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Recommendation Semantic Constraint</em>}' operation.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @see graph.Node#RecommendationSemanticConstraint(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map)
+	 * @generated
+	 */
+	public void testRecommendationSemanticConstraint__DiagnosticChain_Map() {
+		// TODO: implement this operation test method
+		// Ensure that you remove @generated or mark it @generated NOT
+		fail();
+	}
+
+	/**
 	 * Tests the '{@link graph.Node#StoreSemanticConstraint(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Store Semantic Constraint</em>}' operation.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
@@ -197,6 +300,19 @@ public class NodeTest extends TestCase {
 	}
 
 	/**
+	 * Tests the '{@link graph.Node#ClusteringSemanticConstraint(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Clustering Semantic Constraint</em>}' operation.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @see graph.Node#ClusteringSemanticConstraint(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map)
+	 * @generated
+	 */
+	public void testClusteringSemanticConstraint__DiagnosticChain_Map() {
+		// TODO: implement this operation test method
+		// Ensure that you remove @generated or mark it @generated NOT
+		fail();
+	}
+
+	/**
 	 * Tests the '{@link graph.Node#ComparatorSemanticConstraint(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Comparator Semantic Constraint</em>}' operation.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
@@ -204,6 +320,45 @@ public class NodeTest extends TestCase {
 	 * @generated
 	 */
 	public void testComparatorSemanticConstraint__DiagnosticChain_Map() {
+		// TODO: implement this operation test method
+		// Ensure that you remove @generated or mark it @generated NOT
+		fail();
+	}
+
+	/**
+	 * Tests the '{@link graph.Node#DimensionalityReductionSemanticConstraint(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Dimensionality Reduction Semantic Constraint</em>}' operation.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @see graph.Node#DimensionalityReductionSemanticConstraint(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map)
+	 * @generated
+	 */
+	public void testDimensionalityReductionSemanticConstraint__DiagnosticChain_Map() {
+		// TODO: implement this operation test method
+		// Ensure that you remove @generated or mark it @generated NOT
+		fail();
+	}
+
+	/**
+	 * Tests the '{@link graph.Node#PrivacyPolicyViolationCritical(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Privacy Policy Violation Critical</em>}' operation.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @see graph.Node#PrivacyPolicyViolationCritical(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map)
+	 * @generated
+	 */
+	public void testPrivacyPolicyViolationCritical__DiagnosticChain_Map() {
+		// TODO: implement this operation test method
+		// Ensure that you remove @generated or mark it @generated NOT
+		fail();
+	}
+
+	/**
+	 * Tests the '{@link graph.Node#PredictionSemanticConstraint(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Prediction Semantic Constraint</em>}' operation.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @see graph.Node#PredictionSemanticConstraint(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map)
+	 * @generated
+	 */
+	public void testPredictionSemanticConstraint__DiagnosticChain_Map() {
 		// TODO: implement this operation test method
 		// Ensure that you remove @generated or mark it @generated NOT
 		fail();
@@ -282,6 +437,19 @@ public class NodeTest extends TestCase {
 	 * @generated
 	 */
 	public void testUserSemanticConstraint__DiagnosticChain_Map() {
+		// TODO: implement this operation test method
+		// Ensure that you remove @generated or mark it @generated NOT
+		fail();
+	}
+
+	/**
+	 * Tests the '{@link graph.Node#DataGenerationSemanticConstraint(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map) <em>Data Generation Semantic Constraint</em>}' operation.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @see graph.Node#DataGenerationSemanticConstraint(org.eclipse.emf.common.util.DiagnosticChain, java.util.Map)
+	 * @generated
+	 */
+	public void testDataGenerationSemanticConstraint__DiagnosticChain_Map() {
 		// TODO: implement this operation test method
 		// Ensure that you remove @generated or mark it @generated NOT
 		fail();

@@ -15,9 +15,11 @@
       <genEnumLiterals ecoreEnumLiteral="model.ecore#//Level/C"/>
     </genEnums>
     <genEnums typeSafeEnumCompatible="false" ecoreEnum="model.ecore#//TrustFactor">
-      <genEnumLiterals ecoreEnumLiteral="model.ecore#//TrustFactor/WEAK"/>
+      <genEnumLiterals ecoreEnumLiteral="model.ecore#//TrustFactor/NONE"/>
+      <genEnumLiterals ecoreEnumLiteral="model.ecore#//TrustFactor/LOW"/>
       <genEnumLiterals ecoreEnumLiteral="model.ecore#//TrustFactor/MEDIUM"/>
-      <genEnumLiterals ecoreEnumLiteral="model.ecore#//TrustFactor/STRONG"/>
+      <genEnumLiterals ecoreEnumLiteral="model.ecore#//TrustFactor/HIGH"/>
+      <genEnumLiterals ecoreEnumLiteral="model.ecore#//TrustFactor/CRITICAL"/>
     </genEnums>
     <genEnums typeSafeEnumCompatible="false" ecoreEnum="model.ecore#//Channel">
       <genEnumLiterals ecoreEnumLiteral="model.ecore#//Channel/WiFi"/>

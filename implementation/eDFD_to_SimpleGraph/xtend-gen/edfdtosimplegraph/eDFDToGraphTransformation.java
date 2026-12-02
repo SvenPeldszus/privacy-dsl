@@ -362,7 +362,8 @@ public class eDFDToGraphTransformation {
 
   private final BatchTransformationRule<Responsibilities.Match, Responsibilities.Matcher> eDFDProcessResponsibilitiesRule = this._batchTransformationRuleFactory.<Responsibilities.Match, Responsibilities.Matcher>createRule().precondition(Responsibilities.Matcher.querySpecification()).action(((Consumer<Responsibilities.Match>) (Responsibilities.Match it) -> {
     try {
-      final ContractBase eDFDResponsibility = it.getR();
+      ContractBase _r = it.getR();
+      final ContractBase eDFDResponsibility = ((ContractBase) _r);
       org.secdfd.model.Process _process = eDFDResponsibility.getProcess();
       final NamedEntity eDFDResponsibilityProcess = ((NamedEntity) _process);
       final EList<Asset> eDFDIncomingAssets = eDFDResponsibility.getIncomeassets();
@@ -1052,11 +1053,20 @@ public class eDFDToGraphTransformation {
     String _trustFactor = node.getTrustFactor();
     if (_trustFactor != null) {
       switch (_trustFactor) {
-        case "WEAK":
+        case "NONE":
           _switchResult = 0;
           break;
-        case "STRONG":
+        case "LOW":
+          _switchResult = 1;
+          break;
+        case "MEDIUM":
           _switchResult = 2;
+          break;
+        case "HIGH":
+          _switchResult = 3;
+          break;
+        case "CRITICAL":
+          _switchResult = 4;
           break;
         default:
           _switchResult = 1;

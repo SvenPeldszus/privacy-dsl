@@ -79,7 +79,7 @@ public class TrustZoneImpl extends ElementImpl implements TrustZone {
 	 * @generated
 	 * @ordered
 	 */
-	protected static final TrustFactor TRUST_FACTOR_EDEFAULT = TrustFactor.WEAK;
+	protected static final TrustFactor TRUST_FACTOR_EDEFAULT = TrustFactor.LOW;
 
 	/**
 	 * The cached value of the '{@link #getTrustFactor() <em>Trust Factor</em>}' attribute.

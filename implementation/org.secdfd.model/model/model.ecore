@@ -15,9 +15,11 @@
     <eLiterals name="C" value="4"/>
   </eClassifiers>
   <eClassifiers xsi:type="ecore:EEnum" name="TrustFactor">
-    <eLiterals name="WEAK"/>
-    <eLiterals name="MEDIUM" value="1"/>
-    <eLiterals name="STRONG" value="2"/>
+    <eLiterals name="NONE" literal="NONE"/>
+    <eLiterals name="LOW" value="1" literal="LOW"/>
+    <eLiterals name="MEDIUM" value="2" literal="MEDIUM"/>
+    <eLiterals name="HIGH" value="3" literal="HIGH"/>
+    <eLiterals name="CRITICAL" value="4" literal="CRITICAL"/>
   </eClassifiers>
   <eClassifiers xsi:type="ecore:EClass" name="Asset" eSuperTypes="#//NamedEntity">
     <eStructuralFeatures xsi:type="ecore:EReference" name="value" upperBound="-1"
@@ -125,7 +127,8 @@
         eType="#//TrustZone" containment="true"/>
     <eStructuralFeatures xsi:type="ecore:EReference" name="attackerprofile" upperBound="-1"
         eType="#//AttackerProfile" containment="true"/>
-    <eStructuralFeatures xsi:type="ecore:EAttribute" name="TrustFactor" eType="#//TrustFactor"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="TrustFactor" eType="#//TrustFactor"
+        defaultValueLiteral="LOW"/>
   </eClassifiers>
   <eClassifiers xsi:type="ecore:EClass" name="ContractBase" abstract="true" eSuperTypes="#//NamedEntity">
     <eStructuralFeatures xsi:type="ecore:EReference" name="incomeassets" upperBound="-1"

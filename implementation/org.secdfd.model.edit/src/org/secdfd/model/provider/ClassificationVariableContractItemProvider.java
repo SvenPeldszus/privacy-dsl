@@ -9,9 +9,11 @@ import java.util.List;
 import org.eclipse.emf.common.notify.AdapterFactory;
 import org.eclipse.emf.common.notify.Notification;
 
+import org.eclipse.emf.edit.provider.ComposeableAdapterFactory;
 import org.eclipse.emf.edit.provider.IItemPropertyDescriptor;
 
 import org.secdfd.model.ClassificationVariableContract;
+import org.secdfd.model.ModelPackage;
 
 /**
  * This is the item provider adapter for a {@link org.secdfd.model.ClassificationVariableContract} object.
@@ -41,8 +43,31 @@ public class ClassificationVariableContractItemProvider extends ContractBaseItem
 		if (itemPropertyDescriptors == null) {
 			super.getPropertyDescriptors(object);
 
+			addCatalogPropertyDescriptor(object);
 		}
 		return itemPropertyDescriptors;
+	}
+
+	/**
+	 * This adds a property descriptor for the Catalog feature.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	protected void addCatalogPropertyDescriptor(Object object) {
+		itemPropertyDescriptors.add
+			(createItemPropertyDescriptor
+				(((ComposeableAdapterFactory)adapterFactory).getRootAdapterFactory(),
+				 getResourceLocator(),
+				 getString("_UI_ClassificationVariableContract_catalog_feature"),
+				 getString("_UI_PropertyDescriptor_description", "_UI_ClassificationVariableContract_catalog_feature", "_UI_ClassificationVariableContract_type"),
+				 ModelPackage.Literals.CLASSIFICATION_VARIABLE_CONTRACT__CATALOG,
+				 true,
+				 false,
+				 true,
+				 null,
+				 null,
+				 null));
 	}
 
 	/**

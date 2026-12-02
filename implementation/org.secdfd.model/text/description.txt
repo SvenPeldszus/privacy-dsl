@@ -85,9 +85,11 @@ Package model <http://www.secdfd.org/secdfd>
     Literal C = 4
 
   Enum TrustFactor
-    Literal WEAK = 0
-    Literal MEDIUM = 1
-    Literal STRONG = 2
+    Literal NONE = 0
+    Literal LOW = 1
+    Literal MEDIUM = 2
+    Literal HIGH = 3
+    Literal CRITICAL = 4
 
   Enum Channel
     Literal WiFi = 0

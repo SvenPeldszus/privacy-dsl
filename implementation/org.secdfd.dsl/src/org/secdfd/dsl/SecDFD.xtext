@@ -171,7 +171,7 @@ enum Level returns Level:
 				N = 'N' | L = 'L' | M = 'M' | H = 'H' | C = 'C';
 
 enum TrustFactor returns TrustFactor:
-				WEAK = 'WEAK' | MEDIUM = 'MEDIUM' | STRONG = 'STRONG';
+				NONE = 'NONE' | LOW = 'LOW' | MEDIUM = 'MEDIUM' | HIGH = 'HIGH' | CRITICAL = 'CRITICAL';
 				
 enum Objective returns Objective:
 				Integrity = 'I' | Confidentiality = 'C' | Availability = 'Av' | Accountability = 'Ac' | Privacy = 'P';

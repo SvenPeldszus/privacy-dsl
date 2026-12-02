@@ -159,8 +159,6 @@ import graph.provider.GraphItemProviderAdapterFactory;
 
 import org.eclipse.ui.actions.WorkspaceModifyOperation;
 
-import org.secdfd.model.provider.ModelItemProviderAdapterFactory;
-
 
 /**
  * This is an example of a Graph model editor.
@@ -713,7 +711,6 @@ public class GraphEditor
 
 		adapterFactory.addAdapterFactory(new ResourceItemProviderAdapterFactory());
 		adapterFactory.addAdapterFactory(new GraphItemProviderAdapterFactory());
-		adapterFactory.addAdapterFactory(new ModelItemProviderAdapterFactory());
 		adapterFactory.addAdapterFactory(new ReflectiveItemProviderAdapterFactory());
 
 		// Create the command stack that will notify this editor as commands are executed.

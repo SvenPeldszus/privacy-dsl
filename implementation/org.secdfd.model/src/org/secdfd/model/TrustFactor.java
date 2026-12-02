@@ -19,16 +19,22 @@ import org.eclipse.emf.common.util.Enumerator;
  */
 public enum TrustFactor implements Enumerator {
 	/**
-	 * The '<em><b>WEAK</b></em>' literal object.
+	 * The '<em><b>NONE</b></em>' literal object.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @see #WEAK_VALUE
+	 * @see #NONE_VALUE
 	 * @generated
 	 * @ordered
 	 */
-	WEAK(0, "WEAK", "WEAK"),
-
-	/**
+	NONE(0, "NONE", "NONE"), /**
+	 * The '<em><b>LOW</b></em>' literal object.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @see #LOW_VALUE
+	 * @generated
+	 * @ordered
+	 */
+	LOW(1, "LOW", "LOW"), /**
 	 * The '<em><b>MEDIUM</b></em>' literal object.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
@@ -36,28 +42,47 @@ public enum TrustFactor implements Enumerator {
 	 * @generated
 	 * @ordered
 	 */
-	MEDIUM(1, "MEDIUM", "MEDIUM"),
+	MEDIUM(2, "MEDIUM", "MEDIUM"),
 
 	/**
-	 * The '<em><b>STRONG</b></em>' literal object.
+	 * The '<em><b>HIGH</b></em>' literal object.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @see #STRONG_VALUE
+	 * @see #HIGH_VALUE
 	 * @generated
 	 * @ordered
 	 */
-	STRONG(2, "STRONG", "STRONG");
-
-	/**
-	 * The '<em><b>WEAK</b></em>' literal value.
+	HIGH(3, "HIGH", "HIGH"), /**
+	 * The '<em><b>CRITICAL</b></em>' literal object.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @see #WEAK
+	 * @see #CRITICAL_VALUE
+	 * @generated
+	 * @ordered
+	 */
+	CRITICAL(4, "CRITICAL", "CRITICAL");
+
+	/**
+	 * The '<em><b>NONE</b></em>' literal value.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @see #NONE
 	 * @model
 	 * @generated
 	 * @ordered
 	 */
-	public static final int WEAK_VALUE = 0;
+	public static final int NONE_VALUE = 0;
+
+	/**
+	 * The '<em><b>LOW</b></em>' literal value.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @see #LOW
+	 * @model
+	 * @generated
+	 * @ordered
+	 */
+	public static final int LOW_VALUE = 1;
 
 	/**
 	 * The '<em><b>MEDIUM</b></em>' literal value.
@@ -68,18 +93,29 @@ public enum TrustFactor implements Enumerator {
 	 * @generated
 	 * @ordered
 	 */
-	public static final int MEDIUM_VALUE = 1;
+	public static final int MEDIUM_VALUE = 2;
 
 	/**
-	 * The '<em><b>STRONG</b></em>' literal value.
+	 * The '<em><b>HIGH</b></em>' literal value.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @see #STRONG
+	 * @see #HIGH
 	 * @model
 	 * @generated
 	 * @ordered
 	 */
-	public static final int STRONG_VALUE = 2;
+	public static final int HIGH_VALUE = 3;
+
+	/**
+	 * The '<em><b>CRITICAL</b></em>' literal value.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @see #CRITICAL
+	 * @model
+	 * @generated
+	 * @ordered
+	 */
+	public static final int CRITICAL_VALUE = 4;
 
 	/**
 	 * An array of all the '<em><b>Trust Factor</b></em>' enumerators.
@@ -89,9 +125,11 @@ public enum TrustFactor implements Enumerator {
 	 */
 	private static final TrustFactor[] VALUES_ARRAY =
 		new TrustFactor[] {
-			WEAK,
+			NONE,
+			LOW,
 			MEDIUM,
-			STRONG,
+			HIGH,
+			CRITICAL,
 		};
 
 	/**
@@ -148,9 +186,11 @@ public enum TrustFactor implements Enumerator {
 	 */
 	public static TrustFactor get(int value) {
 		switch (value) {
-			case WEAK_VALUE: return WEAK;
+			case NONE_VALUE: return NONE;
+			case LOW_VALUE: return LOW;
 			case MEDIUM_VALUE: return MEDIUM;
-			case STRONG_VALUE: return STRONG;
+			case HIGH_VALUE: return HIGH;
+			case CRITICAL_VALUE: return CRITICAL;
 		}
 		return null;
 	}

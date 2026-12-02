@@ -475,15 +475,19 @@ EDFD SunnyPilot[
             ]
 	attack zones:
            "Trust Zone: Outside" [
-               trust factor: WEAK
+               trust factor: LOW
                elements: "E10: Comma AI Server"
     		],
     		"Trust Zone: Vehicle" [
-               trust factor: WEAK
+               trust factor: LOW
                elements: "E8: CAN Bus"
     		],
     		"Trust Zone: Core" [
-               trust factor: STRONG
+               trust factor: HIGH
                elements: "E2: Driver-facing camera", "P17: Vision IPC Client (driver)", "P2: DriverMonitoring", "P3: Driver Monitoring Model"
-    		]
+            ],
+            "Trust Zone: System" [
+               trust factor: MEDIUM
+               elements: "P1: Logging", "P4: alerts rendering", "P5: map rendering", "P6: navigation", "P7: GPS location processing", "P8: Location data fusion", "P9: Sensor data processing", "P10: Vehicle Motion Processing", "P11: Self Driving & Motion Planning", "P12: Device hardware interface", "P13: CAN bus interface", "P14: Self-driving model control", "P15: Car Control", "P16: Radar interface", "P18: Vision IPC Client (road)", "P19: Supercombo Model", "P20: Server Interface", "D1: qlog", "D2: rlog", "D3: camera logs", "E1: UI", "E3: Road-facing camera", "E4: Radar", "E5: Accelerometer", "E6: Gyroscope", "E7: GPS Receiver", "E9: Device Hardware"
+            ]
 ]

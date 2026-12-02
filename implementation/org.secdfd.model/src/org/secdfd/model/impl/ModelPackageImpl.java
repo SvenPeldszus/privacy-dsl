@@ -1072,7 +1072,7 @@ public class ModelPackageImpl extends EPackageImpl implements ModelPackage {
 		initEReference(getTrustZone_Elements(), this.getElement(), null, "elements", null, 0, -1, TrustZone.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_COMPOSITE, IS_RESOLVE_PROXIES, !IS_UNSETTABLE, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
 		initEReference(getTrustZone_Subzones(), this.getTrustZone(), null, "subzones", null, 0, -1, TrustZone.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, IS_COMPOSITE, !IS_RESOLVE_PROXIES, !IS_UNSETTABLE, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
 		initEReference(getTrustZone_Attackerprofile(), this.getAttackerProfile(), null, "attackerprofile", null, 0, -1, TrustZone.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, IS_COMPOSITE, !IS_RESOLVE_PROXIES, !IS_UNSETTABLE, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
-		initEAttribute(getTrustZone_TrustFactor(), this.getTrustFactor(), "TrustFactor", null, 0, 1, TrustZone.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
+		initEAttribute(getTrustZone_TrustFactor(), this.getTrustFactor(), "TrustFactor", "LOW", 0, 1, TrustZone.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
 
 		initEClass(contractBaseEClass, ContractBase.class, "ContractBase", IS_ABSTRACT, !IS_INTERFACE, IS_GENERATED_INSTANCE_CLASS);
 		initEReference(getContractBase_Incomeassets(), this.getAsset(), null, "incomeassets", null, 0, -1, ContractBase.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_COMPOSITE, IS_RESOLVE_PROXIES, !IS_UNSETTABLE, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
@@ -1101,9 +1101,11 @@ public class ModelPackageImpl extends EPackageImpl implements ModelPackage {
 		addEEnumLiteral(levelEEnum, Level.C);
 
 		initEEnum(trustFactorEEnum, TrustFactor.class, "TrustFactor");
-		addEEnumLiteral(trustFactorEEnum, TrustFactor.WEAK);
+		addEEnumLiteral(trustFactorEEnum, TrustFactor.NONE);
+		addEEnumLiteral(trustFactorEEnum, TrustFactor.LOW);
 		addEEnumLiteral(trustFactorEEnum, TrustFactor.MEDIUM);
-		addEEnumLiteral(trustFactorEEnum, TrustFactor.STRONG);
+		addEEnumLiteral(trustFactorEEnum, TrustFactor.HIGH);
+		addEEnumLiteral(trustFactorEEnum, TrustFactor.CRITICAL);
 
 		initEEnum(channelEEnum, Channel.class, "Channel");
 		addEEnumLiteral(channelEEnum, Channel.WI_FI);

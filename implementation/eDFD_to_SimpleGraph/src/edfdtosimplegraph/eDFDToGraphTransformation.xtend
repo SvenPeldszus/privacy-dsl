@@ -265,7 +265,7 @@ class eDFDToGraphTransformation {
 	].build
 
 	val eDFDProcessResponsibilitiesRule = createRule.precondition(Responsibilities.Matcher.querySpecification).action [
-		val eDFDResponsibility = it.r
+		val ContractBase eDFDResponsibility = it.r as ContractBase
 		val eDFDResponsibilityProcess = eDFDResponsibility.process as NamedEntity
 		val eDFDIncomingAssets = eDFDResponsibility.incomeassets
 		val eDFDOutgoingAssets = eDFDResponsibility.outcomeassets
@@ -324,7 +324,7 @@ class eDFDToGraphTransformation {
 		]
 		// actionsString can be derived directly from eDFDResponsibilityActions
 		val actionsString = eDFDResponsibilityActions.toString
-		val sourceResource = eDFDResponsibility.eResource
+		val sourceResource = eDFDResponsibility.eResource()
 		if (sourceResource === null) {
 		    throw new IllegalStateException("Cannot identify a responsibility without its source resource")
 		}
@@ -849,9 +849,12 @@ class eDFDToGraphTransformation {
 	
 	private def void printTrustViolation(Node node, String indent) {
 	    val maxLevel = switch node.trustFactor {
-	        case "WEAK": 0
-	        case "STRONG": 2
-	        default: 1 // MEDIUM or unset
+	        case "NONE": 0
+	        case "LOW": 1
+	        case "MEDIUM": 2
+	        case "HIGH": 3
+	        case "CRITICAL": 4
+	        default: 1
 	    }
 	
 	    val trustFactorLabel =

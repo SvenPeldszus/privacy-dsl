@@ -62,6 +62,7 @@ public interface TrustZone extends Element {
 
 	/**
 	 * Returns the value of the '<em><b>Trust Factor</b></em>' attribute.
+	 * The default value is <code>"LOW"</code>.
 	 * The literals are from the enumeration {@link org.secdfd.model.TrustFactor}.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
@@ -69,7 +70,7 @@ public interface TrustZone extends Element {
 	 * @see org.secdfd.model.TrustFactor
 	 * @see #setTrustFactor(TrustFactor)
 	 * @see org.secdfd.model.ModelPackage#getTrustZone_TrustFactor()
-	 * @model
+	 * @model default="LOW"
 	 * @generated
 	 */
 	TrustFactor getTrustFactor();

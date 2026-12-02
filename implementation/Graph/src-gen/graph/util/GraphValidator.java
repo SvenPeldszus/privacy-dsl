@@ -39,20 +39,20 @@ public class GraphValidator extends EObjectValidator {
 	public static final String DIAGNOSTIC_SOURCE = "graph";
 
 	/**
-	 * The {@link org.eclipse.emf.common.util.Diagnostic#getCode() code} for constraint 'Privacy Policy Violation Strong' of 'Node'.
+	 * The {@link org.eclipse.emf.common.util.Diagnostic#getCode() code} for constraint 'Privacy Policy Violation High' of 'Node'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @generated
 	 */
-	public static final int NODE__PRIVACY_POLICY_VIOLATION_STRONG = 1;
+	public static final int NODE__PRIVACY_POLICY_VIOLATION_HIGH = 1;
 
 	/**
-	 * The {@link org.eclipse.emf.common.util.Diagnostic#getCode() code} for constraint 'Privacy Policy Violation Weak' of 'Node'.
+	 * The {@link org.eclipse.emf.common.util.Diagnostic#getCode() code} for constraint 'Privacy Policy Violation Low' of 'Node'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @generated
 	 */
-	public static final int NODE__PRIVACY_POLICY_VIOLATION_WEAK = 2;
+	public static final int NODE__PRIVACY_POLICY_VIOLATION_LOW = 2;
 
 	/**
 	 * The {@link org.eclipse.emf.common.util.Diagnostic#getCode() code} for constraint 'Prediction Semantic Constraint' of 'Node'.
@@ -60,7 +60,7 @@ public class GraphValidator extends EObjectValidator {
 	 * <!-- end-user-doc -->
 	 * @generated
 	 */
-	public static final int NODE__PREDICTION_SEMANTIC_CONSTRAINT = 21;
+	public static final int NODE__PREDICTION_SEMANTIC_CONSTRAINT = 11;
 
 	/**
 	 * The {@link org.eclipse.emf.common.util.Diagnostic#getCode() code} for constraint 'Copier Semantic Constraint' of 'Node'.
@@ -68,7 +68,7 @@ public class GraphValidator extends EObjectValidator {
 	 * <!-- end-user-doc -->
 	 * @generated
 	 */
-	public static final int NODE__COPIER_SEMANTIC_CONSTRAINT = 14;
+	public static final int NODE__COPIER_SEMANTIC_CONSTRAINT = 12;
 
 	/**
 	 * The {@link org.eclipse.emf.common.util.Diagnostic#getCode() code} for constraint 'Clustering Semantic Constraint' of 'Node'.
@@ -76,7 +76,7 @@ public class GraphValidator extends EObjectValidator {
 	 * <!-- end-user-doc -->
 	 * @generated
 	 */
-	public static final int NODE__CLUSTERING_SEMANTIC_CONSTRAINT = 13;
+	public static final int NODE__CLUSTERING_SEMANTIC_CONSTRAINT = 21;
 
 	/**
 	 * The {@link org.eclipse.emf.common.util.Diagnostic#getCode() code} for constraint 'Verifier Semantic Constraint' of 'Node'.
@@ -84,7 +84,7 @@ public class GraphValidator extends EObjectValidator {
 	 * <!-- end-user-doc -->
 	 * @generated
 	 */
-	public static final int NODE__VERIFIER_SEMANTIC_CONSTRAINT = 11;
+	public static final int NODE__VERIFIER_SEMANTIC_CONSTRAINT = 22;
 
 	/**
 	 * The {@link org.eclipse.emf.common.util.Diagnostic#getCode() code} for constraint 'Data Generation Semantic Constraint' of 'Node'.
@@ -92,7 +92,7 @@ public class GraphValidator extends EObjectValidator {
 	 * <!-- end-user-doc -->
 	 * @generated
 	 */
-	public static final int NODE__DATA_GENERATION_SEMANTIC_CONSTRAINT = 22;
+	public static final int NODE__DATA_GENERATION_SEMANTIC_CONSTRAINT = 19;
 
 	/**
 	 * The {@link org.eclipse.emf.common.util.Diagnostic#getCode() code} for constraint 'Dimensionality Reduction Semantic Constraint' of 'Node'.
@@ -100,7 +100,15 @@ public class GraphValidator extends EObjectValidator {
 	 * <!-- end-user-doc -->
 	 * @generated
 	 */
-	public static final int NODE__DIMENSIONALITY_REDUCTION_SEMANTIC_CONSTRAINT = 15;
+	public static final int NODE__DIMENSIONALITY_REDUCTION_SEMANTIC_CONSTRAINT = 9;
+
+	/**
+	 * The {@link org.eclipse.emf.common.util.Diagnostic#getCode() code} for constraint 'Privacy Policy Violation Critical' of 'Node'.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	public static final int NODE__PRIVACY_POLICY_VIOLATION_CRITICAL = 10;
 
 	/**
 	 * The {@link org.eclipse.emf.common.util.Diagnostic#getCode() code} for constraint 'Business Semantic Constraint' of 'Node'.
@@ -108,7 +116,7 @@ public class GraphValidator extends EObjectValidator {
 	 * <!-- end-user-doc -->
 	 * @generated
 	 */
-	public static final int NODE__BUSINESS_SEMANTIC_CONSTRAINT = 18;
+	public static final int NODE__BUSINESS_SEMANTIC_CONSTRAINT = 7;
 
 	/**
 	 * The {@link org.eclipse.emf.common.util.Diagnostic#getCode() code} for constraint 'Recommendation Semantic Constraint' of 'Node'.
@@ -116,7 +124,7 @@ public class GraphValidator extends EObjectValidator {
 	 * <!-- end-user-doc -->
 	 * @generated
 	 */
-	public static final int NODE__RECOMMENDATION_SEMANTIC_CONSTRAINT = 16;
+	public static final int NODE__RECOMMENDATION_SEMANTIC_CONSTRAINT = 17;
 
 	/**
 	 * The {@link org.eclipse.emf.common.util.Diagnostic#getCode() code} for constraint 'Encrypt Semantic Constraint' of 'Node'.
@@ -124,7 +132,7 @@ public class GraphValidator extends EObjectValidator {
 	 * <!-- end-user-doc -->
 	 * @generated
 	 */
-	public static final int NODE__ENCRYPT_SEMANTIC_CONSTRAINT = 10;
+	public static final int NODE__ENCRYPT_SEMANTIC_CONSTRAINT = 23;
 
 	/**
 	 * The {@link org.eclipse.emf.common.util.Diagnostic#getCode() code} for constraint 'Joiner Semantic Constraint' of 'Node'.
@@ -140,7 +148,7 @@ public class GraphValidator extends EObjectValidator {
 	 * <!-- end-user-doc -->
 	 * @generated
 	 */
-	public static final int NODE__DECRYPT_SEMANTIC_CONSTRAINT = 19;
+	public static final int NODE__DECRYPT_SEMANTIC_CONSTRAINT = 13;
 
 	/**
 	 * The {@link org.eclipse.emf.common.util.Diagnostic#getCode() code} for constraint 'Store Semantic Constraint' of 'Node'.
@@ -148,7 +156,7 @@ public class GraphValidator extends EObjectValidator {
 	 * <!-- end-user-doc -->
 	 * @generated
 	 */
-	public static final int NODE__STORE_SEMANTIC_CONSTRAINT = 23;
+	public static final int NODE__STORE_SEMANTIC_CONSTRAINT = 20;
 
 	/**
 	 * The {@link org.eclipse.emf.common.util.Diagnostic#getCode() code} for constraint 'Comparator Semantic Constraint' of 'Node'.
@@ -156,7 +164,7 @@ public class GraphValidator extends EObjectValidator {
 	 * <!-- end-user-doc -->
 	 * @generated
 	 */
-	public static final int NODE__COMPARATOR_SEMANTIC_CONSTRAINT = 24;
+	public static final int NODE__COMPARATOR_SEMANTIC_CONSTRAINT = 8;
 
 	/**
 	 * The {@link org.eclipse.emf.common.util.Diagnostic#getCode() code} for constraint 'Discarder Semantic Constraint' of 'Node'.
@@ -164,7 +172,7 @@ public class GraphValidator extends EObjectValidator {
 	 * <!-- end-user-doc -->
 	 * @generated
 	 */
-	public static final int NODE__DISCARDER_SEMANTIC_CONSTRAINT = 5;
+	public static final int NODE__DISCARDER_SEMANTIC_CONSTRAINT = 6;
 
 	/**
 	 * The {@link org.eclipse.emf.common.util.Diagnostic#getCode() code} for constraint 'Attacker Observation Violation' of 'Node'.
@@ -172,7 +180,7 @@ public class GraphValidator extends EObjectValidator {
 	 * <!-- end-user-doc -->
 	 * @generated
 	 */
-	public static final int NODE__ATTACKER_OBSERVATION_VIOLATION = 12;
+	public static final int NODE__ATTACKER_OBSERVATION_VIOLATION = 5;
 
 	/**
 	 * The {@link org.eclipse.emf.common.util.Diagnostic#getCode() code} for constraint 'Decision Making Semantic Constraint' of 'Node'.
@@ -180,7 +188,15 @@ public class GraphValidator extends EObjectValidator {
 	 * <!-- end-user-doc -->
 	 * @generated
 	 */
-	public static final int NODE__DECISION_MAKING_SEMANTIC_CONSTRAINT = 20;
+	public static final int NODE__DECISION_MAKING_SEMANTIC_CONSTRAINT = 14;
+
+	/**
+	 * The {@link org.eclipse.emf.common.util.Diagnostic#getCode() code} for constraint 'Privacy Policy Violation None' of 'Node'.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	public static final int NODE__PRIVACY_POLICY_VIOLATION_NONE = 15;
 
 	/**
 	 * The {@link org.eclipse.emf.common.util.Diagnostic#getCode() code} for constraint 'Splitter Semantic Constraint' of 'Node'.
@@ -188,7 +204,7 @@ public class GraphValidator extends EObjectValidator {
 	 * <!-- end-user-doc -->
 	 * @generated
 	 */
-	public static final int NODE__SPLITTER_SEMANTIC_CONSTRAINT = 17;
+	public static final int NODE__SPLITTER_SEMANTIC_CONSTRAINT = 26;
 
 	/**
 	 * The {@link org.eclipse.emf.common.util.Diagnostic#getCode() code} for constraint 'Forward Semantic Constraint' of 'Node'.
@@ -196,7 +212,7 @@ public class GraphValidator extends EObjectValidator {
 	 * <!-- end-user-doc -->
 	 * @generated
 	 */
-	public static final int NODE__FORWARD_SEMANTIC_CONSTRAINT = 7;
+	public static final int NODE__FORWARD_SEMANTIC_CONSTRAINT = 25;
 
 	/**
 	 * The {@link org.eclipse.emf.common.util.Diagnostic#getCode() code} for constraint 'Authenticator Semantic Constraint' of 'Node'.
@@ -204,7 +220,7 @@ public class GraphValidator extends EObjectValidator {
 	 * <!-- end-user-doc -->
 	 * @generated
 	 */
-	public static final int NODE__AUTHENTICATOR_SEMANTIC_CONSTRAINT = 6;
+	public static final int NODE__AUTHENTICATOR_SEMANTIC_CONSTRAINT = 24;
 
 	/**
 	 * The {@link org.eclipse.emf.common.util.Diagnostic#getCode() code} for constraint 'Classification Semantic Constraint' of 'Node'.
@@ -220,7 +236,7 @@ public class GraphValidator extends EObjectValidator {
 	 * <!-- end-user-doc -->
 	 * @generated
 	 */
-	public static final int NODE__USER_SEMANTIC_CONSTRAINT = 8;
+	public static final int NODE__USER_SEMANTIC_CONSTRAINT = 18;
 
 	/**
 	 * The {@link org.eclipse.emf.common.util.Diagnostic#getCode() code} for constraint 'Privacy Policy Violation Medium' of 'Node'.
@@ -228,7 +244,7 @@ public class GraphValidator extends EObjectValidator {
 	 * <!-- end-user-doc -->
 	 * @generated
 	 */
-	public static final int NODE__PRIVACY_POLICY_VIOLATION_MEDIUM = 9;
+	public static final int NODE__PRIVACY_POLICY_VIOLATION_MEDIUM = 16;
 
 	/**
 	 * A constant with a fixed name that can be used as the base value for additional hand written constants.
@@ -236,7 +252,7 @@ public class GraphValidator extends EObjectValidator {
 	 * <!-- end-user-doc -->
 	 * @generated
 	 */
-	private static final int GENERATED_DIAGNOSTIC_CODE_COUNT = 24;
+	private static final int GENERATED_DIAGNOSTIC_CODE_COUNT = 26;
 
 	/**
 	 * A constant with a fixed name that can be used as the base value for additional hand written constants in a derived class.
@@ -343,30 +359,32 @@ public class GraphValidator extends EObjectValidator {
 		if (result || diagnostics != null) result &= validate_UniqueID(node, diagnostics, context);
 		if (result || diagnostics != null) result &= validate_EveryKeyUnique(node, diagnostics, context);
 		if (result || diagnostics != null) result &= validate_EveryMapEntryUnique(node, diagnostics, context);
-		if (result || diagnostics != null) result &= validateNode_ComparatorSemanticConstraint(node, diagnostics, context);
-		if (result || diagnostics != null) result &= validateNode_PrivacyPolicyViolationStrong(node, diagnostics, context);
-		if (result || diagnostics != null) result &= validateNode_PrivacyPolicyViolationWeak(node, diagnostics, context);
+		if (result || diagnostics != null) result &= validateNode_SplitterSemanticConstraint(node, diagnostics, context);
+		if (result || diagnostics != null) result &= validateNode_PrivacyPolicyViolationHigh(node, diagnostics, context);
+		if (result || diagnostics != null) result &= validateNode_PrivacyPolicyViolationLow(node, diagnostics, context);
 		if (result || diagnostics != null) result &= validateNode_ClassificationSemanticConstraint(node, diagnostics, context);
 		if (result || diagnostics != null) result &= validateNode_JoinerSemanticConstraint(node, diagnostics, context);
-		if (result || diagnostics != null) result &= validateNode_DiscarderSemanticConstraint(node, diagnostics, context);
-		if (result || diagnostics != null) result &= validateNode_AuthenticatorSemanticConstraint(node, diagnostics, context);
-		if (result || diagnostics != null) result &= validateNode_ForwardSemanticConstraint(node, diagnostics, context);
-		if (result || diagnostics != null) result &= validateNode_UserSemanticConstraint(node, diagnostics, context);
-		if (result || diagnostics != null) result &= validateNode_PrivacyPolicyViolationMedium(node, diagnostics, context);
-		if (result || diagnostics != null) result &= validateNode_EncryptSemanticConstraint(node, diagnostics, context);
-		if (result || diagnostics != null) result &= validateNode_VerifierSemanticConstraint(node, diagnostics, context);
 		if (result || diagnostics != null) result &= validateNode_AttackerObservationViolation(node, diagnostics, context);
-		if (result || diagnostics != null) result &= validateNode_ClusteringSemanticConstraint(node, diagnostics, context);
-		if (result || diagnostics != null) result &= validateNode_CopierSemanticConstraint(node, diagnostics, context);
-		if (result || diagnostics != null) result &= validateNode_DimensionalityReductionSemanticConstraint(node, diagnostics, context);
-		if (result || diagnostics != null) result &= validateNode_RecommendationSemanticConstraint(node, diagnostics, context);
-		if (result || diagnostics != null) result &= validateNode_SplitterSemanticConstraint(node, diagnostics, context);
+		if (result || diagnostics != null) result &= validateNode_DiscarderSemanticConstraint(node, diagnostics, context);
 		if (result || diagnostics != null) result &= validateNode_BusinessSemanticConstraint(node, diagnostics, context);
+		if (result || diagnostics != null) result &= validateNode_ComparatorSemanticConstraint(node, diagnostics, context);
+		if (result || diagnostics != null) result &= validateNode_DimensionalityReductionSemanticConstraint(node, diagnostics, context);
+		if (result || diagnostics != null) result &= validateNode_PrivacyPolicyViolationCritical(node, diagnostics, context);
+		if (result || diagnostics != null) result &= validateNode_PredictionSemanticConstraint(node, diagnostics, context);
+		if (result || diagnostics != null) result &= validateNode_CopierSemanticConstraint(node, diagnostics, context);
 		if (result || diagnostics != null) result &= validateNode_DecryptSemanticConstraint(node, diagnostics, context);
 		if (result || diagnostics != null) result &= validateNode_DecisionMakingSemanticConstraint(node, diagnostics, context);
-		if (result || diagnostics != null) result &= validateNode_PredictionSemanticConstraint(node, diagnostics, context);
+		if (result || diagnostics != null) result &= validateNode_PrivacyPolicyViolationNone(node, diagnostics, context);
+		if (result || diagnostics != null) result &= validateNode_PrivacyPolicyViolationMedium(node, diagnostics, context);
+		if (result || diagnostics != null) result &= validateNode_RecommendationSemanticConstraint(node, diagnostics, context);
+		if (result || diagnostics != null) result &= validateNode_UserSemanticConstraint(node, diagnostics, context);
 		if (result || diagnostics != null) result &= validateNode_DataGenerationSemanticConstraint(node, diagnostics, context);
 		if (result || diagnostics != null) result &= validateNode_StoreSemanticConstraint(node, diagnostics, context);
+		if (result || diagnostics != null) result &= validateNode_ClusteringSemanticConstraint(node, diagnostics, context);
+		if (result || diagnostics != null) result &= validateNode_VerifierSemanticConstraint(node, diagnostics, context);
+		if (result || diagnostics != null) result &= validateNode_EncryptSemanticConstraint(node, diagnostics, context);
+		if (result || diagnostics != null) result &= validateNode_AuthenticatorSemanticConstraint(node, diagnostics, context);
+		if (result || diagnostics != null) result &= validateNode_ForwardSemanticConstraint(node, diagnostics, context);
 		return result;
 	}
 
@@ -441,6 +459,16 @@ public class GraphValidator extends EObjectValidator {
 	}
 
 	/**
+	 * Validates the PrivacyPolicyViolationCritical constraint of '<em>Node</em>'.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	public boolean validateNode_PrivacyPolicyViolationCritical(Node node, DiagnosticChain diagnostics, Map<Object, Object> context) {
+		return node.PrivacyPolicyViolationCritical(diagnostics, context);
+	}
+
+	/**
 	 * Validates the BusinessSemanticConstraint constraint of '<em>Node</em>'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
@@ -511,26 +539,6 @@ public class GraphValidator extends EObjectValidator {
 	}
 
 	/**
-	 * Validates the PrivacyPolicyViolationStrong constraint of '<em>Node</em>'.
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @generated
-	 */
-	public boolean validateNode_PrivacyPolicyViolationStrong(Node node, DiagnosticChain diagnostics, Map<Object, Object> context) {
-		return node.PrivacyPolicyViolationStrong(diagnostics, context);
-	}
-
-	/**
-	 * Validates the PrivacyPolicyViolationWeak constraint of '<em>Node</em>'.
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @generated
-	 */
-	public boolean validateNode_PrivacyPolicyViolationWeak(Node node, DiagnosticChain diagnostics, Map<Object, Object> context) {
-		return node.PrivacyPolicyViolationWeak(diagnostics, context);
-	}
-
-	/**
 	 * Validates the PredictionSemanticConstraint constraint of '<em>Node</em>'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
@@ -571,6 +579,16 @@ public class GraphValidator extends EObjectValidator {
 	}
 
 	/**
+	 * Validates the PrivacyPolicyViolationNone constraint of '<em>Node</em>'.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	public boolean validateNode_PrivacyPolicyViolationNone(Node node, DiagnosticChain diagnostics, Map<Object, Object> context) {
+		return node.PrivacyPolicyViolationNone(diagnostics, context);
+	}
+
+	/**
 	 * Validates the SplitterSemanticConstraint constraint of '<em>Node</em>'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
@@ -578,6 +596,26 @@ public class GraphValidator extends EObjectValidator {
 	 */
 	public boolean validateNode_SplitterSemanticConstraint(Node node, DiagnosticChain diagnostics, Map<Object, Object> context) {
 		return node.SplitterSemanticConstraint(diagnostics, context);
+	}
+
+	/**
+	 * Validates the PrivacyPolicyViolationHigh constraint of '<em>Node</em>'.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	public boolean validateNode_PrivacyPolicyViolationHigh(Node node, DiagnosticChain diagnostics, Map<Object, Object> context) {
+		return node.PrivacyPolicyViolationHigh(diagnostics, context);
+	}
+
+	/**
+	 * Validates the PrivacyPolicyViolationLow constraint of '<em>Node</em>'.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	public boolean validateNode_PrivacyPolicyViolationLow(Node node, DiagnosticChain diagnostics, Map<Object, Object> context) {
+		return node.PrivacyPolicyViolationLow(diagnostics, context);
 	}
 
 	/**
