@@ -28,9 +28,11 @@ import java.util.List;
 import java.util.Objects;
 import java.util.Set;
 import java.util.function.Consumer;
+import org.eclipse.emf.common.util.Diagnostic;
 import org.eclipse.emf.common.util.EList;
 import org.eclipse.emf.ecore.EObject;
 import org.eclipse.emf.ecore.resource.Resource;
+import org.eclipse.emf.ecore.util.Diagnostician;
 import org.eclipse.viatra.query.runtime.api.ViatraQueryEngine;
 import org.eclipse.viatra.transformation.runtime.emf.modelmanipulation.IModelManipulations;
 import org.eclipse.viatra.transformation.runtime.emf.modelmanipulation.SimpleModelManipulations;
@@ -428,8 +430,13 @@ public class eDFDToGraphTransformation {
       };
       final NodeResponsibility graphResponsibility = ObjectExtensions.<NodeResponsibility>operator_doubleArrow(((NodeResponsibility) _createChild), _function_1);
       final String actionsString = eDFDResponsibilityActions.toString();
-      graphResponsibility.setID(eDFDResponsibilityProcess.getName().concat(actionsString).concat(
-        eDFDResponsibility.getIncomeassets().toString()));
+      final Resource sourceResource = eDFDResponsibility.eResource();
+      if ((sourceResource == null)) {
+        throw new IllegalStateException("Cannot identify a responsibility without its source resource");
+      }
+      String _uRIFragment = sourceResource.getURIFragment(eDFDResponsibility);
+      String _plus = ("responsibility:" + _uRIFragment);
+      graphResponsibility.setID(_plus);
       EObject _createChild_1 = this.manipulation.createChild(this.edfd2graph, this.trPackage.getEDFDToGraph_EdfdGraphTraces(), this.trPackage.getEDFDGraphTrace());
       final Procedure1<EObject> _function_2 = (EObject it_1) -> {
         try {
@@ -957,28 +964,153 @@ public class eDFDToGraphTransformation {
     this.assignEdgeLabels(IterableExtensions.<Edge>toList(edges));
   })).build();
 
-  public void execute() {
+  public String execute() {
+    String _xblockexpression = null;
+    {
+      StringConcatenation _builder = new StringConcatenation();
+      _builder.append("Executing transformation on entire eDFD: ");
+      String _name = this.edfd2graph.getEdfds().getName();
+      _builder.append(_name);
+      InputOutput.<String>println(_builder.toString());
+      this.edfd2graph.getGraphs().getSubgraphs().clear();
+      this.edfd2graph.getEdfdGraphTraces().clear();
+      this.edfd2graph.getGraphEndToEndTrace().clear();
+      this.statements.<EDFD.Match>fireAllCurrent(this.buildFirstSubgraphRule);
+      this.statements.<Assets.Match>fireAllCurrent(this.eDFDAssetRule);
+      this.statements.<NodeElements.Match>fireAllCurrent(this.eDFDNodeElementRule);
+      this.statements.<Boundaries.Match>fireAllCurrent(this.eDFDNodeAttackerZoneRule);
+      this.statements.<NodeElements.Match>fireAllCurrent(this.eDFDOutFlowRule);
+      this.statements.<NodeElements.Match>fireAllCurrent(this.eDFDInFlowRule);
+      this.statements.<Responsibilities.Match>fireAllCurrent(this.eDFDProcessResponsibilitiesRule);
+      this.statements.<ProcessElements.Match>fireAllCurrent(this.eDFDProcessRule);
+      this.statements.<BoundariesAssets.Match>fireAllCurrent(this.eDFDTBRule);
+      this.statements.<EDFDAsset.Match>fireAllCurrent(this.eDFDModifyAsset);
+      this.statements.<EDFD.Match>fireAllCurrent(this.eDFDToOneGraphRule);
+      this.statements.<EEandDSElement.Match>fireAllCurrent(this.initLabels);
+      this.statements.<EDFD.Match>fireAllCurrent(this.propagateLabelsInOrder);
+      final Diagnostic diagnostic = Diagnostician.INSTANCE.validate(this.edfd2graph.getGraphs());
+      String _xifexpression = null;
+      int _severity = diagnostic.getSeverity();
+      boolean _notEquals = (_severity != Diagnostic.OK);
+      if (_notEquals) {
+        InputOutput.<String>println("Graph validation failed:");
+        this.printDiagnostic(diagnostic, "");
+      } else {
+        _xifexpression = InputOutput.<String>println("Graph validation successful:");
+      }
+      _xblockexpression = _xifexpression;
+    }
+    return _xblockexpression;
+  }
+
+  private String severityName(final int severity) {
+    String _switchResult = null;
+    switch (severity) {
+      case Diagnostic.ERROR:
+        _switchResult = "ERROR";
+        break;
+      case Diagnostic.WARNING:
+        _switchResult = "WARNING";
+        break;
+      case Diagnostic.INFO:
+        _switchResult = "INFO";
+        break;
+      default:
+        _switchResult = "UNKNOWN";
+        break;
+    }
+    return _switchResult;
+  }
+
+  private void printDiagnostic(final Diagnostic diagnostic, final String indent) {
+    int _severity = diagnostic.getSeverity();
+    boolean _notEquals = (_severity != Diagnostic.OK);
+    if (_notEquals) {
+      final Node node = IterableExtensions.<Node>head(Iterables.<Node>filter(diagnostic.getData(), Node.class));
+      if (((node != null) && diagnostic.getMessage().contains("PrivacyPolicyViolation"))) {
+        this.printTrustViolation(node, indent);
+      } else {
+        StringConcatenation _builder = new StringConcatenation();
+        _builder.append(indent);
+        _builder.append("[");
+        String _severityName = this.severityName(diagnostic.getSeverity());
+        _builder.append(_severityName);
+        _builder.append("] ");
+        String _message = diagnostic.getMessage();
+        _builder.append(_message);
+        InputOutput.<String>println(_builder.toString());
+      }
+    }
+    List<Diagnostic> _children = diagnostic.getChildren();
+    for (final Diagnostic child : _children) {
+      this.printDiagnostic(child, (indent + "  "));
+    }
+  }
+
+  private void printTrustViolation(final Node node, final String indent) {
+    int _switchResult = (int) 0;
+    String _trustFactor = node.getTrustFactor();
+    if (_trustFactor != null) {
+      switch (_trustFactor) {
+        case "WEAK":
+          _switchResult = 0;
+          break;
+        case "STRONG":
+          _switchResult = 2;
+          break;
+        default:
+          _switchResult = 1;
+          break;
+      }
+    } else {
+      _switchResult = 1;
+    }
+    final int maxLevel = _switchResult;
+    String _xifexpression = null;
+    String _trustFactor_1 = node.getTrustFactor();
+    boolean _tripleEquals = (_trustFactor_1 == null);
+    if (_tripleEquals) {
+      _xifexpression = "default/MEDIUM";
+    } else {
+      _xifexpression = node.getTrustFactor();
+    }
+    final String trustFactorLabel = _xifexpression;
     StringConcatenation _builder = new StringConcatenation();
-    _builder.append("Executing transformation on entire eDFD: ");
-    String _name = this.edfd2graph.getEdfds().getName();
+    _builder.append(indent);
+    _builder.append("[WARNING] Trust-factor violation at ");
+    String _name = node.getName();
     _builder.append(_name);
+    _builder.append(" (");
+    _builder.append(trustFactorLabel);
+    _builder.append(", max level ");
+    _builder.append(maxLevel);
+    _builder.append(")");
     InputOutput.<String>println(_builder.toString());
-    this.edfd2graph.getGraphs().getSubgraphs().clear();
-    this.edfd2graph.getEdfdGraphTraces().clear();
-    this.edfd2graph.getGraphEndToEndTrace().clear();
-    this.statements.<EDFD.Match>fireAllCurrent(this.buildFirstSubgraphRule);
-    this.statements.<Assets.Match>fireAllCurrent(this.eDFDAssetRule);
-    this.statements.<NodeElements.Match>fireAllCurrent(this.eDFDNodeElementRule);
-    this.statements.<Boundaries.Match>fireAllCurrent(this.eDFDNodeAttackerZoneRule);
-    this.statements.<NodeElements.Match>fireAllCurrent(this.eDFDOutFlowRule);
-    this.statements.<NodeElements.Match>fireAllCurrent(this.eDFDInFlowRule);
-    this.statements.<Responsibilities.Match>fireAllCurrent(this.eDFDProcessResponsibilitiesRule);
-    this.statements.<ProcessElements.Match>fireAllCurrent(this.eDFDProcessRule);
-    this.statements.<BoundariesAssets.Match>fireAllCurrent(this.eDFDTBRule);
-    this.statements.<EDFDAsset.Match>fireAllCurrent(this.eDFDModifyAsset);
-    this.statements.<EDFD.Match>fireAllCurrent(this.eDFDToOneGraphRule);
-    this.statements.<EEandDSElement.Match>fireAllCurrent(this.initLabels);
-    this.statements.<EDFD.Match>fireAllCurrent(this.propagateLabelsInOrder);
+    final LinkedHashSet<Edge> edges = CollectionLiterals.<Edge>newLinkedHashSet();
+    edges.addAll(node.getInedges());
+    edges.addAll(node.getOutedges());
+    for (final Edge edge : edges) {
+      final Function1<EdgeLabel, Boolean> _function = (EdgeLabel it) -> {
+        int _level = it.getLevel();
+        return Boolean.valueOf((_level > maxLevel));
+      };
+      Iterable<EdgeLabel> _filter = IterableExtensions.<EdgeLabel>filter(edge.getEdgelabel(), _function);
+      for (final EdgeLabel label : _filter) {
+        StringConcatenation _builder_1 = new StringConcatenation();
+        _builder_1.append(indent);
+        _builder_1.append("  Flow ");
+        String _iD = edge.getID();
+        _builder_1.append(_iD);
+        _builder_1.append(": ");
+        String _objective = label.getObjective();
+        _builder_1.append(_objective);
+        _builder_1.append(" level ");
+        int _level = label.getLevel();
+        _builder_1.append(_level);
+        _builder_1.append(" exceeds the limit");
+        InputOutput.<String>println(_builder_1.toString());
+      }
+    }
   }
 
   public void dispose() {

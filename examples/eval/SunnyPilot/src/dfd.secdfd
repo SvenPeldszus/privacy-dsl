@@ -473,4 +473,17 @@ EDFD SunnyPilot[
                 outgoing flows:
                     "F66: navigation instructions" [ assets: "navigation instructions" source: "E10: Comma AI Server" targets: "P20: Server Interface" ]
             ]
+	attack zones:
+           "Trust Zone: Outside" [
+               trust factor: WEAK
+               elements: "E10: Comma AI Server"
+    		],
+    		"Trust Zone: Vehicle" [
+               trust factor: WEAK
+               elements: "E8: CAN Bus"
+    		],
+    		"Trust Zone: Core" [
+               trust factor: STRONG
+               elements: "E2: Driver-facing camera", "P17: Vision IPC Client (driver)", "P2: DriverMonitoring", "P3: Driver Monitoring Model"
+    		]
 ]

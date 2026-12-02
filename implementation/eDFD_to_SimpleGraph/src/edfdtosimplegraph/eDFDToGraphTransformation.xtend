@@ -38,6 +38,8 @@ import org.secdfd.model.Value
 import traceability.EDFDToGraph
 import traceability.TraceabilityPackage
 import java.util.List
+import org.eclipse.emf.common.util.Diagnostic
+import org.eclipse.emf.ecore.util.Diagnostician
 
 class eDFDToGraphTransformation {
 	/** VIATRA Query Pattern group **/
@@ -322,8 +324,12 @@ class eDFDToGraphTransformation {
 		]
 		// actionsString can be derived directly from eDFDResponsibilityActions
 		val actionsString = eDFDResponsibilityActions.toString
-		graphResponsibility.ID = eDFDResponsibilityProcess.name.concat(actionsString).concat(
-			eDFDResponsibility.incomeassets.toString)
+		val sourceResource = eDFDResponsibility.eResource
+		if (sourceResource === null) {
+		    throw new IllegalStateException("Cannot identify a responsibility without its source resource")
+		}
+		graphResponsibility.ID =
+		    "responsibility:" + sourceResource.getURIFragment(eDFDResponsibility)
 
 		edfd2graph.createChild(EDFDToGraph_EdfdGraphTraces, EDFDGraphTrace) => [
 			addTo(EDFDGraphTrace_EdfdElements, eDFDResponsibility)
@@ -732,6 +738,7 @@ class eDFDToGraphTransformation {
 	        }
 	    }
 	}
+	
 
 	val propagateLabelsInOrder = createRule.precondition(edfdtosimplegraph.EDFD.Matcher.querySpecification).action [
 		
@@ -803,8 +810,68 @@ class eDFDToGraphTransformation {
 		initLabels.fireAllCurrent
 		// propagate on the entire graph
 		propagateLabelsInOrder.fireAllCurrent
+		
+		val diagnostic = Diagnostician.INSTANCE.validate(edfd2graph.graphs)
+		if (diagnostic.severity != Diagnostic.OK) {
+		    println("Graph validation failed:")
+		    printDiagnostic(diagnostic,"")
+		}
+		else{
+			println("Graph validation successful:")
+		}
 
 	}
+	
+	private def String severityName(int severity) {
+	    switch severity {
+	        case Diagnostic.ERROR: "ERROR"
+	        case Diagnostic.WARNING: "WARNING"
+	        case Diagnostic.INFO: "INFO"
+	        default: "UNKNOWN"
+	    }
+	}
+	
+	private def void printDiagnostic(Diagnostic diagnostic, String indent) {
+	    if (diagnostic.severity != Diagnostic.OK) {
+	        val node = diagnostic.data.filter(Node).head
+	
+	        if (node !== null && diagnostic.message.contains("PrivacyPolicyViolation")) {
+	            printTrustViolation(node, indent)
+	        } else {
+	            println('''«indent»[«severityName(diagnostic.severity)»] «diagnostic.message»''')
+	        }
+	    }
+	
+	    for (Diagnostic child : diagnostic.children) {
+	        printDiagnostic(child, indent + "  ")
+	    }
+	}
+	
+	private def void printTrustViolation(Node node, String indent) {
+	    val maxLevel = switch node.trustFactor {
+	        case "WEAK": 0
+	        case "STRONG": 2
+	        default: 1 // MEDIUM or unset
+	    }
+	
+	    val trustFactorLabel =
+	    if (node.trustFactor === null) "default/MEDIUM" else node.trustFactor
+	
+		println('''«indent»[WARNING] Trust-factor violation at «node.name» («trustFactorLabel», max level «maxLevel»)''')
+
+	
+	    val edges = newLinkedHashSet
+	    edges.addAll(node.inedges)
+	    edges.addAll(node.outedges)
+	
+	    for (Edge edge : edges) {
+	        for (EdgeLabel label : edge.edgelabel.filter[level > maxLevel]) {
+	            println('''«indent»  Flow «edge.ID»: «label.objective» level «label.level» exceeds the limit''')
+	        }
+	    }
+	}
+
+	
 
 	def dispose() {
 		if (transformation !== null) {
